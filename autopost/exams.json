@@ -109,5 +109,36 @@
         "threads": "th"
       }
     }
+  },
+  "takken": {
+    "label": "宅建1問一答（@millegrains_app）",
+    "ledger": "takken/posts.json",
+    "state": "autopost/state_takken.json",
+    "image_base_url": "https://raw.githubusercontent.com/millegrains/sns-cards/main/",
+    "morning_at": "08:55",
+    "evening_at": "21:25",
+    "platforms": [
+      "threads",
+      "instagram"
+    ],
+    "instagram_api": "instagram_login",
+    "instagram_replacements": [
+      [
+        "👇 アプリで今すぐ答え合わせ\\nhttps?://\\S+",
+        "📲 アプリはプロフィールのリンクから（iOS／Android 無料）"
+      ],
+      [
+        "iOS: https?://\\S+\\nAndroid: https?://\\S+",
+        "📲 アプリはプロフィールのリンクから（iOS／Android 無料）"
+      ]
+    ],
+    "threads_reply_image": true,
+    "skip_platform_without_token": true,
+    "link_tag": {
+      "page": "https://millegrains.github.io/sns-cards/takken.html",
+      "codes": {
+        "threads": "th"
+      }
+    }
   }
 }
