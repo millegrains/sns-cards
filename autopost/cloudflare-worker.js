@@ -20,11 +20,15 @@ const TIMETABLE = {
   "8:00": ["mankan-autopost.yml"],
   "8:25": ["kangyo-autopost.yml"],
   "8:30": ["kangyo-autopost.yml"],
+  "8:55": ["takken-autopost.yml"],
+  "9:00": ["takken-autopost.yml"],
   "20:25": ["chintai-autopost.yml"],
   "20:30": ["chintai-autopost.yml"],
   "20:50": ["sommelier-autopost.yml"],
   "20:55": ["sommelier-autopost.yml", "mankan-autopost.yml", "kangyo-autopost.yml"],
   "21:00": ["mankan-autopost.yml", "kangyo-autopost.yml"],
+  "21:25": ["takken-autopost.yml"],
+  "21:30": ["takken-autopost.yml"],
 };
 
 const API = "https://api.github.com/repos/millegrains/sns-cards/actions/workflows/";
