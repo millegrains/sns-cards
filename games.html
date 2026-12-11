@@ -3,17 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ミルグランゲームズ｜無料ゲームアプリ一覧</title>
+  <title>Millegrains Games｜無料ゲームアプリ一覧</title>
 
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="ミルグランゲームズ">
-  <meta property="og:title" content="ミルグランゲームズ｜無料ゲームアプリ一覧">
-  <meta property="og:description" content="おひとり様麻雀・懐かしの野球ボードゲーム・おひとり様専用 大富豪・ホースレースゲーム。全部無料で遊べます。">
+  <meta property="og:site_name" content="Millegrains Games">
+  <meta property="og:title" content="Millegrains Games｜Free Game Apps">
+  <meta property="og:description" content="Solo Mahjong, Retro Baseball Board, Daifugou, Horse Racing. All free to play.">
   <meta property="og:url" content="https://millegrains.github.io/sns-cards/games.html">
-  <meta property="og:locale" content="ja_JP">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="ミルグランゲームズ｜無料ゲームアプリ一覧">
-  <meta name="twitter:description" content="おひとり様麻雀・野球ボード・大富豪・ホースレース。全部無料で遊べます。">
+  <meta name="twitter:title" content="Millegrains Games｜Free Game Apps">
+  <meta name="twitter:description" content="Solo Mahjong, Retro Baseball Board, Daifugou, Horse Racing. All free to play.">
 
   <style>
     body {
@@ -26,6 +25,12 @@
     header { text-align: center; padding: 8px 16px 4px; max-width: 480px; }
     header h1 { font-size: 24px; margin: 0 0 6px; }
     header p { color: #94a3b8; font-size: 14px; line-height: 1.6; margin: 0; }
+    .langs { display: flex; gap: 8px; justify-content: center; margin: 14px 0 2px; flex-wrap: wrap; }
+    .langs button {
+      background: #1e293b; color: #cbd5e1; border: 1px solid #334155; border-radius: 9999px;
+      padding: 7px 14px; font-size: 13px; font-weight: 700; cursor: pointer;
+    }
+    .langs button.on { background: #f8fafc; color: #0f172a; border-color: #f8fafc; }
     .card {
       background-color: #1e293b; border: 1px solid #334155; border-radius: 24px;
       padding: 24px; max-width: 480px; width: 90%; box-sizing: border-box;
@@ -57,87 +62,216 @@
     .btn-ios { background-color: #f8fafc; color: #0f172a; }
     .btn-android { background-color: #22c55e; color: #052e16; }
     .btn-yt { background-color: #dc2626; color: #fff; }
+    .demo-pill {
+      display: inline-block; padding: 9px 16px; border-radius: 999px; border: 2px solid #16a34a;
+      color: #bbf7d0; font-weight: 700; font-size: 14px; text-decoration: none;
+    }
     .note { font-size: 12px; color: #64748b; margin-top: 10px; }
     footer { color: #64748b; font-size: 12px; margin-top: 28px; text-align: center; line-height: 1.7; }
   </style>
 </head>
 <body>
   <header>
-    <h1>ミルグランゲームズ</h1>
-    <p>一人でじっくり遊べる、無料のゲームアプリ集。<br>気になるゲームを選んでダウンロードしてください。</p>
+    <h1>Millegrains Games</h1>
+    <p data-i18n="tagline">一人でじっくり遊べる、無料のゲームアプリ集。<br>気になるゲームを選んでダウンロードしてください。</p>
+    <div class="langs" id="langs">
+      <button data-lang="ja" class="on">日本語</button>
+      <button data-lang="en">English</button>
+      <button data-lang="es">Español</button>
+      <button data-lang="zh">繁體中文</button>
+    </div>
   </header>
 
   <section class="card" id="mahjong">
     <div class="tile t-mahjong">🀄</div>
-    <span class="badge event">週末イベント開催中</span>
-    <h2>おひとり様麻雀</h2>
-    <p>一人で遊べる本格リーチ麻雀。伝説の雀士との対決や、毎日出題の「何切る」クイズも。</p>
+    <span class="badge event" data-i18n="badge_weekend">週末イベント開催中</span>
+    <h2 data-i18n="mj_name">おひとり様麻雀</h2>
+    <p data-i18n="mj_desc">一人で遊べる本格リーチ麻雀。伝説の雀士との対決や、毎日出題の「何切る」クイズも。</p>
     <div style="margin: 4px 0 10px;">
-      <a href="nankiru.html" style="display:inline-block; padding:9px 16px; border-radius:999px; border:2px solid #16a34a; color:#bbf7d0; font-weight:700; font-size:14px; text-decoration:none;">🀄 Webで「何切る」を1問体験</a>
+      <a class="demo-pill" href="nankiru.html" data-i18n="mj_demo">🀄 Webで「何切る」を1問体験</a>
     </div>
     <div class="btn-group">
-      <a class="btn btn-ios store" data-store="ios" href="https://apps.apple.com/jp/app/id6788205979">App Store でダウンロード</a>
-      <a class="btn btn-android store" data-store="android" href="https://play.google.com/store/apps/details?id=com.millegrains.mahjong">Google Play でダウンロード</a>
+      <a class="btn btn-ios store" data-store="ios" href="https://apps.apple.com/jp/app/id6788205979" data-i18n="btn_ios">App Store でダウンロード</a>
+      <a class="btn btn-android store" data-store="android" href="https://play.google.com/store/apps/details?id=com.millegrains.mahjong" data-i18n="btn_android">Google Play でダウンロード</a>
     </div>
   </section>
 
   <section class="card" id="baseball">
     <div class="tile t-baseball">⚾</div>
-    <span class="badge event">週末イベント開催中</span>
-    <h2>懐かしの野球ボードゲーム</h2>
-    <p>野球盤をスマホで再現。ホームラン競争やランキング対戦で盛り上がろう。4言語対応。</p>
+    <span class="badge event" data-i18n="badge_weekend">週末イベント開催中</span>
+    <h2 data-i18n="bb_name">懐かしの野球ボードゲーム</h2>
+    <p data-i18n="bb_desc">野球盤をスマホで再現。ホームラン競争やランキング対戦で盛り上がろう。4言語対応。</p>
     <div class="btn-group">
-      <a class="btn btn-ios store" data-store="ios" href="https://apps.apple.com/jp/app/id6817693289">App Store でダウンロード</a>
-      <a class="btn btn-android store" data-store="android" href="https://play.google.com/store/apps/details?id=com.millegrains.baseballboard">Google Play でダウンロード</a>
+      <a class="btn btn-ios store" data-store="ios" href="https://apps.apple.com/jp/app/id6817693289" data-i18n="btn_ios">App Store でダウンロード</a>
+      <a class="btn btn-android store" data-store="android" href="https://play.google.com/store/apps/details?id=com.millegrains.baseballboard" data-i18n="btn_android">Google Play でダウンロード</a>
     </div>
   </section>
 
   <section class="card" id="daifugou">
     <div class="tile t-daifugou">🃏</div>
-    <span class="badge event">週末イベント開催中</span>
-    <h2>おひとり様専用 大富豪</h2>
-    <p>一人で遊べるCPU対戦の大富豪（大貧民）。革命も縛りもルール設定自由。年末年始トーナメントも開催。</p>
+    <span class="badge event" data-i18n="badge_weekend">週末イベント開催中</span>
+    <h2 data-i18n="df_name">おひとり様専用 大富豪</h2>
+    <p data-i18n="df_desc">一人で遊べるCPU対戦の大富豪（大貧民）。革命も縛りもルール設定自由。年末年始トーナメントも開催。</p>
     <div class="btn-group">
-      <a class="btn btn-android store" data-store="android" href="https://play.google.com/store/apps/details?id=com.millegrains.daifugou">Google Play でダウンロード</a>
+      <a class="btn btn-android store" data-store="android" href="https://play.google.com/store/apps/details?id=com.millegrains.daifugou" data-i18n="btn_android">Google Play でダウンロード</a>
     </div>
-    <div class="note">※ iOS版は準備中です</div>
+    <div class="note" data-i18n="note_ios">※ iOS版は準備中です</div>
   </section>
 
   <section class="card" id="keiba">
     <div class="tile t-keiba">🐎</div>
-    <span class="badge event">年末イベント開催予定</span>
-    <h2>ホースレースゲーム：昭和ゲームセンター</h2>
-    <p>ゲーセンのメダルゲームみたいな競馬ゲーム。大当たり番付で一攫千金を狙おう。</p>
+    <span class="badge event" data-i18n="badge_yearend">年末イベント開催予定</span>
+    <h2 data-i18n="kb_name">ホースレースゲーム：昭和ゲームセンター</h2>
+    <p data-i18n="kb_desc">ゲーセンのメダルゲームみたいな競馬ゲーム。大当たり番付で一攫千金を狙おう。</p>
     <div class="btn-group">
-      <a class="btn btn-android store" data-store="android" href="https://play.google.com/store/apps/details?id=com.millegrains.showahorserace">Google Play でダウンロード</a>
+      <a class="btn btn-android store" data-store="android" href="https://play.google.com/store/apps/details?id=com.millegrains.showahorserace" data-i18n="btn_android">Google Play でダウンロード</a>
     </div>
-    <div class="note">※ iOS版は準備中です</div>
+    <div class="note" data-i18n="note_ios">※ iOS版は準備中です</div>
   </section>
 
   <section class="card" id="youtube">
     <div class="tile" style="background:linear-gradient(135deg,#7f1d1d,#dc2626)">▶</div>
-    <h2>YouTube「ミルグランゲームズ」</h2>
-    <p>プレイ動画やイベント情報はこちらでも発信中。</p>
+    <h2 data-i18n="yt_name">YouTube「Millegrains Games」</h2>
+    <p data-i18n="yt_desc">プレイ動画やイベント情報はこちらでも発信中。</p>
     <div class="btn-group">
-      <a class="btn btn-yt" href="https://www.youtube.com/@millegrains_games">チャンネルを見る</a>
+      <a class="btn btn-yt" href="https://www.youtube.com/@millegrains_games" data-i18n="yt_btn">チャンネルを見る</a>
     </div>
   </section>
 
   <footer>
     Millegrains Co.,ltd.<br>
-    お問い合わせ： info@millegrains.co.jp
+    <span data-i18n="contact">お問い合わせ</span>： info@millegrains.co.jp
   </footer>
 
   <script>
-    // 流入元コード（?s=ig など）を Google Play の referrer に引き継いで計測する
+    var I18N = {
+      ja: {
+        tagline: '一人でじっくり遊べる、無料のゲームアプリ集。<br>気になるゲームを選んでダウンロードしてください。',
+        badge_weekend: '週末イベント開催中',
+        badge_yearend: '年末イベント開催予定',
+        mj_name: 'おひとり様麻雀',
+        mj_desc: '一人で遊べる本格リーチ麻雀。伝説の雀士との対決や、毎日出題の「何切る」クイズも。',
+        mj_demo: '🀄 Webで「何切る」を1問体験',
+        bb_name: '懐かしの野球ボードゲーム',
+        bb_desc: '野球盤をスマホで再現。ホームラン競争やランキング対戦で盛り上がろう。4言語対応。',
+        df_name: 'おひとり様専用 大富豪',
+        df_desc: '一人で遊べるCPU対戦の大富豪（大貧民）。革命も縛りもルール設定自由。年末年始トーナメントも開催。',
+        kb_name: 'ホースレースゲーム：昭和ゲームセンター',
+        kb_desc: 'ゲーセンのメダルゲームみたいな競馬ゲーム。大当たり番付で一攫千金を狙おう。',
+        yt_name: 'YouTube「Millegrains Games」',
+        yt_desc: 'プレイ動画やイベント情報はこちらでも発信中。',
+        yt_btn: 'チャンネルを見る',
+        btn_ios: 'App Store でダウンロード',
+        btn_android: 'Google Play でダウンロード',
+        note_ios: '※ iOS版は準備中です',
+        contact: 'お問い合わせ',
+        title: 'Millegrains Games｜無料ゲームアプリ一覧'
+      },
+      en: {
+        tagline: 'Free game apps you can enjoy solo, at your own pace.<br>Pick a game and download it free.',
+        badge_weekend: 'Weekend event on now',
+        badge_yearend: 'Year-end event coming soon',
+        mj_name: 'Solo Mahjong',
+        mj_desc: 'Full riichi mahjong for one player. Face legendary players and try the daily "What to discard?" quiz.',
+        mj_demo: '🀄 Try a "What to discard?" question in your browser',
+        bb_name: 'Retro Baseball Board Game',
+        bb_desc: 'The classic tabletop baseball board game on your phone. Home run contests and ranking battles. In 4 languages.',
+        df_name: 'Daifugou (Solo)',
+        df_desc: 'The classic Japanese card game against the CPU. Revolutions, bindings and custom rules. New Year tournament too.',
+        kb_name: 'Horse Racing: Retro Arcade',
+        kb_desc: 'A horse racing game like the medal games in retro arcades. Climb the jackpot rankings!',
+        yt_name: 'YouTube "Millegrains Games"',
+        yt_desc: 'Gameplay videos and event news are posted here too.',
+        yt_btn: 'Visit the channel',
+        btn_ios: 'Download on the App Store',
+        btn_android: 'Get it on Google Play',
+        note_ios: '* iOS version coming soon',
+        contact: 'Contact',
+        title: 'Millegrains Games｜Free Game Apps'
+      },
+      es: {
+        tagline: 'Juegos gratuitos para disfrutar en solitario, a tu ritmo.<br>Elige un juego y descárgalo gratis.',
+        badge_weekend: 'Evento de fin de semana en curso',
+        badge_yearend: 'Evento de fin de año próximamente',
+        mj_name: 'Mahjong en solitario',
+        mj_desc: 'Mahjong riichi completo para un jugador. Enfréntate a jugadores legendarios y prueba el reto diario «¿Qué descartar?». (App en japonés e inglés)',
+        mj_demo: '🀄 Prueba una pregunta «¿Qué descartar?» en tu navegador',
+        bb_name: 'Béisbol de mesa retro',
+        bb_desc: 'El clásico juego de béisbol de mesa en tu teléfono. Concursos de jonrones y clasificaciones. En 4 idiomas.',
+        df_name: 'Daifugou (en solitario)',
+        df_desc: 'El clásico juego de cartas japonés contra la CPU. Revoluciones y reglas personalizables. (App en japonés e inglés)',
+        kb_name: 'Carreras de caballos retro',
+        kb_desc: 'Un juego de carreras de caballos como los de los salones recreativos retro. ¡Sube en la clasificación de premios! (App en japonés)',
+        yt_name: 'YouTube "Millegrains Games"',
+        yt_desc: 'Aquí también publicamos videos de juego y noticias de eventos.',
+        yt_btn: 'Visitar el canal',
+        btn_ios: 'Descargar en App Store',
+        btn_android: 'Descargar en Google Play',
+        note_ios: '* Versión iOS próximamente',
+        contact: 'Contacto',
+        title: 'Millegrains Games｜Juegos gratuitos'
+      },
+      zh: {
+        tagline: '可以一個人慢慢玩的免費遊戲 App 合集。<br>挑一款喜歡的遊戲，免費下載。',
+        badge_weekend: '週末活動進行中',
+        badge_yearend: '年末活動即將登場',
+        mj_name: '單人麻將',
+        mj_desc: '一個人也能玩的正統立直麻將。與傳說雀士對決，還有每日「何切」測驗。（App 為日文・英文）',
+        mj_demo: '🀄 在網頁上體驗一題「何切」',
+        bb_name: '懷舊棒球棋盤遊戲',
+        bb_desc: '把棒球盤搬到手機上。全壘打大賽與排行榜對戰，支援 4 種語言。',
+        df_name: '大富豪（單人版）',
+        df_desc: '一個人與 CPU 對戰的大富豪。革命、綁牌、規則自由設定，還有跨年錦標賽。（App 為日文・英文）',
+        kb_name: '賽馬遊戲：復古遊戲中心',
+        kb_desc: '像遊戲中心代幣機的賽馬遊戲。挑戰大獎排行榜，一獲千金！（App 為日文）',
+        yt_name: 'YouTube「Millegrains Games」',
+        yt_desc: '遊玩影片與活動資訊也在這裡發布。',
+        yt_btn: '前往頻道',
+        btn_ios: '在 App Store 下載',
+        btn_android: '在 Google Play 下載',
+        note_ios: '※ iOS 版準備中',
+        contact: '聯絡我們',
+        title: 'Millegrains Games｜免費遊戲 App 一覽'
+      }
+    };
+
+    function setLang(lang) {
+      if (!I18N[lang]) lang = 'ja';
+      var dict = I18N[lang];
+      document.querySelectorAll('[data-i18n]').forEach(function (el) {
+        var key = el.getAttribute('data-i18n');
+        if (dict[key] !== undefined) el.innerHTML = dict[key];
+      });
+      document.documentElement.lang = (lang === 'zh') ? 'zh-Hant' : lang;
+      document.title = dict.title;
+      document.querySelectorAll('#langs button').forEach(function (b) {
+        b.classList.toggle('on', b.getAttribute('data-lang') === lang);
+      });
+    }
+
     (function () {
-      var s = new URLSearchParams(location.search).get('s');
+      // 流入元コード（?s=ig など）を Google Play の referrer に引き継いで計測する
+      var params = new URLSearchParams(location.search);
+      var s = params.get('s');
       if (s) {
         document.querySelectorAll('a.store[data-store="android"]').forEach(function (a) {
           var ref = 'utm_source%3D' + encodeURIComponent(s) + '%26utm_medium%3Dsns';
           a.href += (a.href.indexOf('?') >= 0 ? '&' : '?') + 'referrer=' + ref;
         });
       }
+      // 言語：?lang= を最優先、なければブラウザ言語、最後は日本語
+      var lang = params.get('lang');
+      if (!lang) {
+        var nav = (navigator.language || 'ja').toLowerCase();
+        if (nav.indexOf('en') === 0) lang = 'en';
+        else if (nav.indexOf('es') === 0) lang = 'es';
+        else if (nav.indexOf('zh') === 0) lang = 'zh';
+        else lang = 'ja';
+      }
+      setLang(lang);
+      document.querySelectorAll('#langs button').forEach(function (b) {
+        b.addEventListener('click', function () { setLang(b.getAttribute('data-lang')); });
+      });
       // #mahjong などのアンカーで来たら、そのカードを目立たせる
       var id = location.hash.replace('#', '');
       if (id) {
