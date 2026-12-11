@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://millegrains.github.io/sns-cards/sitemap.xml
