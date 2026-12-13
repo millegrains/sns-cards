@@ -14,37 +14,114 @@
 <meta property="og:description" content="大富豪・ババ抜き・七並べのルールと勝ち方をまとめて解説。革命・8切り・都落ちなどのローカルルール、ババ抜きのコツ、七並べのパス3回の使い方まで。アプリ「クラシックトランプ」の仕様に沿った解説です。">
 <meta property="og:url" content="https://millegrains.github.io/sns-cards/classic-trump/">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "大富豪・ババ抜き・七並べ ルールまとめ", "headline": "大富豪・ババ抜き・七並べのルールまとめ", "description": "大富豪・ババ抜き・七並べのルールと勝ち方をまとめて解説。革命・8切り・都落ちなどのローカルルール、ババ抜きのコツ、七並べのパス3回の使い方まで。アプリ「クラシックトランプ」の仕様に沿った解説です。", "inLanguage": "ja", "url": "https://millegrains.github.io/sns-cards/classic-trump/", "itemListElement": [{"@type": "ListItem", "position": 1, "url": "https://millegrains.github.io/sns-cards/classic-trump/daifugo-rules/"}, {"@type": "ListItem", "position": 2, "url": "https://millegrains.github.io/sns-cards/classic-trump/daifugo-local-rules/"}, {"@type": "ListItem", "position": 3, "url": "https://millegrains.github.io/sns-cards/classic-trump/babanuki/"}, {"@type": "ListItem", "position": 4, "url": "https://millegrains.github.io/sns-cards/classic-trump/shichinarabe/"}, {"@type": "ListItem", "position": 5, "url": "https://millegrains.github.io/sns-cards/classic-trump/which-game/"}, {"@type": "ListItem", "position": 6, "url": "https://millegrains.github.io/sns-cards/classic-trump/glossary/"}]}</script>
-<style>body{font-family:-apple-system,'Segoe UI',Roboto,Arial,sans-serif;margin:0;background:#0f172a;color:#f8fafc;line-height:1.7}main{max-width:720px;margin:0 auto;padding:24px 16px 48px}a{color:#93c5fd}.q{background:#1e293b;border:1px solid #334155;border-radius:16px;padding:20px;margin:16px 0}table{border-collapse:collapse;width:100%;margin:12px 0}th,td{border:1px solid #334155;padding:8px 10px;text-align:left;font-size:15px}th{background:#1e293b}.btn{display:block;text-align:center;padding:14px;border-radius:12px;text-decoration:none;font-weight:700;margin:8px 0}.btn-ios{background:#2563eb;color:#fff}.btn-android{background:#10b981;color:#fff}.note{color:#94a3b8;font-size:13px}.lang-switch{margin-bottom:8px}</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DotGothic16&family=M+PLUS+Rounded+1c:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>:root{--font-head:'DotGothic16','Zen Maru Gothic','Hiragino Maru Gothic ProN',sans-serif;--font-body:'M PLUS Rounded 1c','Hiragino Maru Gothic ProN','Hiragino Sans','Noto Sans JP',sans-serif;}
+:root{
+--bg:#16102a;
+--ink:#f5efe0;
+--muted:#b6a8d8;
+--link:#ffd166;
+--surface:#241a44;
+--card-border:rgba(255,209,102,.28);
+--accent:#ffb000;
+--accent-2:#ff5d8f;
+--focus:#ffd166;
+--hero-grad:linear-gradient(160deg,#3b1470 0%,#241a44 60%,#170f30 100%);
+--hero-ink:#fff7e0;
+--hero-sub:#d9c9f2;
+--panel:rgba(0,0,0,.35);
+--radius:14px;
+--shadow:0 4px 14px rgba(0,0,0,.45);
+--shadow-hover:0 12px 26px rgba(0,0,0,.55);
+--btn1-a:#ffb000;
+--btn1-b:#ff7847;
+--btn1-ink:#2a1503;
+--btn1-shadow:rgba(255,120,71,.4);
+--btn2-a:#ff5d8f;
+--btn2-b:#c2337f;
+--btn2-ink:#ffffff;
+--btn2-shadow:rgba(194,51,127,.4);
+}
+body{background:radial-gradient(100% 50% at 50% 0%,#2c1a56 0%,#16102a 55%) fixed,#16102a}
+.hero{box-shadow:0 0 0 2px rgba(255,176,0,.35),0 14px 34px rgba(0,0,0,.5)}
+.hero::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.05) 0 2px,transparent 2px 4px);pointer-events:none}
+.hero>*{position:relative}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{font-family:var(--font-body);margin:0;background:var(--bg);color:var(--ink);line-height:1.75;font-size:16px}
+main{max-width:760px;margin:0 auto;padding:0 16px 56px}
+a{color:var(--link)}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--focus);outline-offset:2px;border-radius:6px}
+.hero{position:relative;overflow:hidden;margin:0 -16px;padding:34px 24px 30px;background:var(--hero-grad);color:var(--hero-ink);border-radius:0 0 28px 28px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.hero h1{font-family:var(--font-head);font-weight:900;font-size:clamp(24px,6vw,34px);line-height:1.4;margin:10px 0 12px;letter-spacing:.02em}
+.hero p{margin:8px 0;color:var(--hero-sub)}
+.lang-switch{font-size:13px;color:var(--hero-sub);margin:0}
+.lang-switch a{color:var(--hero-ink);font-weight:700}
+h2{font-family:var(--font-head);font-weight:700;font-size:21px;margin:34px 0 10px;padding-left:12px;border-left:5px solid var(--accent);line-height:1.5}
+.theme-grid{list-style:none;padding:0;margin:18px 0 6px;display:grid;grid-template-columns:1fr;gap:12px}
+@media(min-width:640px){.theme-grid{grid-template-columns:1fr 1fr}}
+.theme-card{display:flex;align-items:center;gap:14px;background:var(--surface);border:1px solid var(--card-border);border-radius:var(--radius);padding:16px 18px;text-decoration:none;color:var(--ink);box-shadow:var(--shadow);transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease;position:relative}
+.theme-card::after{content:"›";position:absolute;right:16px;top:50%;transform:translateY(-50%);font-size:24px;font-weight:700;color:var(--accent);opacity:.65}
+.theme-card:hover,.theme-card:active{transform:translateY(-3px);border-color:var(--accent);box-shadow:var(--shadow-hover)}
+.theme-card .thumb{flex:0 0 auto;width:44px;height:auto;border-radius:7px;box-shadow:0 3px 6px rgba(0,0,0,.3)}
+.theme-card .tname{display:block;font-family:var(--font-head);font-weight:700;font-size:17px;line-height:1.5;padding-right:18px}
+.theme-card .tmeta{display:block;font-size:13px;color:var(--muted);padding-right:18px}
+.note{color:var(--muted);font-size:13px}
+.cta-card{background:var(--surface);border:1px solid var(--card-border);border-radius:22px;padding:24px 20px;margin:30px 0 8px;box-shadow:var(--shadow);text-align:center;position:relative;overflow:hidden}
+.cta-card::before{content:"";position:absolute;inset:0 0 auto 0;height:6px;background:linear-gradient(90deg,var(--accent),var(--accent-2))}
+.cta-card h3{font-family:var(--font-head);font-weight:900;font-size:20px;margin:6px 0 8px}
+.cta-card p{margin:6px 0 14px;color:var(--muted);font-size:15px}
+.btn{display:block;text-align:center;padding:16px 14px;border-radius:14px;text-decoration:none;font-weight:800;font-size:16px;margin:10px 0;min-height:52px;transition:transform .15s ease,box-shadow .15s ease,filter .15s ease}
+.btn:hover,.btn:active{transform:translateY(-2px);filter:brightness(1.06)}
+.btn-ios{background:linear-gradient(135deg,var(--btn1-a),var(--btn1-b));color:var(--btn1-ink);box-shadow:0 8px 20px var(--btn1-shadow)}
+.btn-android{background:linear-gradient(135deg,var(--btn2-a),var(--btn2-b));color:#fff;box-shadow:0 8px 20px var(--btn2-shadow)}
+.demo-link{display:inline-block;margin-top:4px;font-weight:700}
+@media(prefers-reduced-motion:reduce){.theme-card,.btn{transition:none}.theme-card:hover,.btn:hover{transform:none}}
+
+.q{background:var(--surface);border:1px solid var(--card-border);border-radius:var(--radius);padding:20px;margin:16px 0;box-shadow:var(--shadow)}
+.q h3{font-family:var(--font-head);font-weight:700;font-size:18px;line-height:1.55;margin:2px 0 10px}
+.q p{margin:8px 0}
+h3{font-family:var(--font-head)}
+ol.choices{padding-left:1.5em;margin:8px 0}
+ol.choices li{margin:5px 0}
+details{margin-top:12px;background:var(--panel);border-radius:10px;padding:12px 14px}
+details p{margin:8px 0}
+summary{cursor:pointer;font-weight:700;color:var(--accent)}
+main ul:not(.theme-grid){padding-left:1.35em}
+main ul:not(.theme-grid)>li{margin:6px 0}
+main ul:not(.theme-grid)>li::marker{color:var(--accent);font-weight:700}
+table{border-collapse:collapse;width:100%;margin:14px 0;font-size:14.5px}
+th,td{border:1px solid var(--card-border);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--panel);font-family:var(--font-head);font-weight:700}
+.hero .note{color:var(--hero-sub)}
+.dora-line{display:flex;align-items:center;gap:8px;font-weight:700;margin:8px 0}
+.hand{display:flex;flex-wrap:nowrap;justify-content:center;gap:2px;background:radial-gradient(120% 90% at 50% 0%,#2c8a4e 0%,#1f7a41 60%,#176335 100%);border-radius:12px;padding:12px 8px;margin:10px 0 6px}
+.tile{width:13.4%;max-width:48px;line-height:0}
+.tile img{width:100%;height:auto;display:block;border-radius:5px;box-shadow:0 2px 3px rgba(0,0,0,.35)}
+.tile.small{width:30px;max-width:30px}
+.hand-text{font-size:13px;color:var(--muted);margin:4px 0 10px}
+</style>
 </head>
 <body>
-<main>
-<p class="note lang-switch">English version: <a href="en/">Daifugou, Old Maid & Sevens — Rules Guide (English)</a></p>
+<main><div class="hero"><p class="note lang-switch">English version: <a href="en/">Daifugou, Old Maid & Sevens — Rules Guide (English)</a></p></div>
 <h1>大富豪・ババ抜き・七並べのルールまとめ</h1>
 <p>定番トランプゲーム3種のルールと勝ち方をまとめたページです。ルールはアプリ「クラシックトランプ」（大富豪・ババ抜き・七並べの3ゲーム合本）の仕様に沿って解説しています。対戦相手はCPUキャラ3人で、1人で遊べます。</p>
 <h2>3つの定番トランプゲーム</h2>
 <h3>大富豪</h3>
 <p>手札をいち早く出し切ることを競う、場のカードより強いカードを出していくゲームです。革命・8切り・都落ちといったローカルルールが勝敗を大きく左右します。このアプリではローカルルールを設定で ON／OFF できます。</p>
-<ul>
-<li><a href="daifugo-rules/">大富豪のルールと勝ち方</a></li>
-<li><a href="daifugo-local-rules/">大富豪のローカルルール一覧</a></li>
-</ul>
+<ul class="theme-grid"><li><a href="daifugo-rules/" class="theme-card"><span><span class="tname">大富豪のルールと勝ち方</span></span></a></li><li><a href="daifugo-local-rules/" class="theme-card"><span><span class="tname">大富豪のローカルルール一覧</span></span></a></li></ul>
 <h3>ババ抜き</h3>
 <p>隣の相手から裏向きのカードを1枚引き、ペアを捨てていくゲームです。最後までジョーカーを持っていた人が負け。このアプリでは、相手キャラごとにジョーカーの置き方や引き方に癖があり、その読み合いがコツになります。</p>
-<ul>
-<li><a href="babanuki/">ババ抜きのルールとコツ</a></li>
-</ul>
+<ul class="theme-grid"><li><a href="babanuki/" class="theme-card"><span><span class="tname">ババ抜きのルールとコツ</span></span></a></li></ul>
 <h3>七並べ</h3>
 <p>場に並んだ7の両隣から順にカードを出していくゲームです。このアプリではパスは3回までで、4回目のパスで脱落します。パスの使い方まで含めて解説します。</p>
-<ul>
-<li><a href="shichinarabe/">七並べのルールとパス3回の使い方</a></li>
-</ul>
+<ul class="theme-grid"><li><a href="shichinarabe/" class="theme-card"><span><span class="tname">七並べのルールとパス3回の使い方</span></span></a></li></ul>
 <h3>迷ったら・用語を調べたいとき</h3>
-<ul>
-<li><a href="which-game/">大富豪・ババ抜き・七並べ、今日はどれで遊ぶ？（3ゲーム比較）</a></li>
-<li><a href="glossary/">大富豪の用語集｜都落ち・スペ3返し・反則上がりとは</a></li>
-</ul>
+<ul class="theme-grid"><li><a href="which-game/" class="theme-card"><span><span class="tname">大富豪・ババ抜き・七並べ、今日はどれで遊ぶ？（3ゲーム比較）</span></span></a></li><li><a href="glossary/" class="theme-card"><span><span class="tname">大富豪の用語集｜都落ち・スペ3返し・反則上がりとは</span></span></a></li></ul>
 <h2>アプリで遊ぶ</h2>
-<section class="q">
+<section class="cta-card">
 <h3>このルール、そのまま遊べます</h3>
 <p>「クラシックトランプ」は、大富豪・ババ抜き・七並べの3つが入ったトランプアプリです。相手は個性のあるCPUキャラ3人。ここで解説した大富豪のローカルルール（革命・8切り・スペ3返し・縛り・都落ち・反則上がり）は標準で ON になっていて、設定で ON／OFF もできます。七並べの「パス3回まで・4回目で脱落」も、このアプリの仕様そのままです。</p>
 <a class="btn btn-ios" href="https://apps.apple.com/jp/app/id6804592068?pt=129007059&ct=seo_classic-trump_hub&mt=8">App Storeで開く（クラシックトランプ）</a>

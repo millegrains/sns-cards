@@ -20,26 +20,109 @@
 <meta property="og:description" content="Baseball Umpire Quiz – 5 practice questions on Umpire Mechanics: Advanced, published free (this topic has 50 questions in total). Answers and key-point explanations included. All 400 questions are in the app.">
 <meta property="og:url" content="https://millegrains.github.io/sns-cards/umpire/en/mechanics-advanced/">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Quiz", "name": "Baseball Umpire Quiz [Umpire Mechanics: Advanced] 5 Practice Questions (with Explanations)", "about": "Umpire Mechanics: Advanced", "inLanguage": "en", "hasPart": [{"@type": "Question", "eduQuestionType": "Multiple choice", "text": "With no runners on base, where should the 1st base umpire stand?", "acceptedAnswer": {"@type": "Answer", "text": "Outside the foul line, behind 1st base (the 'A' position). This lets you see both the batted ball and the runner."}}, {"@type": "Question", "eduQuestionType": "Multiple choice", "text": "With a runner on 1st base, where should the 1st base umpire stand?", "acceptedAnswer": {"@type": "Answer", "text": "Near the edge of the infield grass, roughly halfway between 1st and 2nd, slightly toward 1st (the 'B' position). This lets you watch both pickoffs and ground balls."}}, {"@type": "Question", "eduQuestionType": "Multiple choice", "text": "With a runner on 2nd -- or runners on 1st and 2nd, or the bases loaded -- where should the 1st base umpire stand?", "acceptedAnswer": {"@type": "Answer", "text": "Near the edge of the infield grass, closer to 2nd base (the 'C' position). This gives a wide view of both the runner on 2nd and the batted ball."}}, {"@type": "Question", "eduQuestionType": "Multiple choice", "text": "With no runners on base, the batter puts the ball in play. How does the plate umpire move?", "acceptedAnswer": {"@type": "Answer", "text": "If the ball is hit fair, move toward 1st base to help confirm the batter-runner reaching 1st."}}, {"@type": "Question", "eduQuestionType": "Multiple choice", "text": "With a runner on 3rd base, the batter puts the ball in play. What is the plate umpire's top priority?", "acceptedAnswer": {"@type": "Answer", "text": "Confirming whether the runner from 3rd touched home plate (confirming whether a run scored)."}}]}</script>
-<style>body{font-family:-apple-system,'Segoe UI',Roboto,Arial,sans-serif;margin:0;background:#0f172a;color:#f8fafc;line-height:1.7}main{max-width:720px;margin:0 auto;padding:24px 16px 48px}a{color:#93c5fd}.q{background:#1e293b;border:1px solid #334155;border-radius:16px;padding:20px;margin:16px 0}ol.choices{padding-left:1.4em}details{margin-top:12px;background:#0f172a;border-radius:8px;padding:12px}.btn{display:block;text-align:center;padding:14px;border-radius:12px;text-decoration:none;font-weight:700;margin:8px 0}.btn-ios{background:#2563eb;color:#fff}.btn-android{background:#10b981;color:#fff}.note{color:#94a3b8;font-size:13px}.lang-switch{margin-bottom:8px}</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap" rel="stylesheet">
+<style>:root{--font-head:'Zen Kaku Gothic New','Hiragino Kaku Gothic ProN','Noto Sans JP',sans-serif;--font-body:'Zen Kaku Gothic New','Hiragino Kaku Gothic ProN','Noto Sans JP',sans-serif;}
+:root{
+--bg:#0a1420;
+--ink:#eef4fa;
+--muted:#9db4c8;
+--link:#7cc4ff;
+--surface:#12283d;
+--card-border:rgba(124,196,255,.25);
+--accent:#e8b93c;
+--accent-2:#3fa7f5;
+--focus:#ffd75e;
+--hero-grad:linear-gradient(160deg,#1d4e79 0%,#123453 55%,#0a1c30 100%);
+--hero-ink:#ffffff;
+--hero-sub:#c3d9ec;
+--panel:rgba(0,0,0,.3);
+--radius:16px;
+--shadow:0 4px 14px rgba(0,0,0,.35);
+--shadow-hover:0 12px 26px rgba(0,0,0,.45);
+--btn1-a:#ffd75e;
+--btn1-b:#dfa51f;
+--btn1-ink:#33270a;
+--btn1-shadow:rgba(223,165,31,.35);
+--btn2-a:#2f8fdd;
+--btn2-b:#1d5fa8;
+--btn2-shadow:rgba(29,95,168,.4);
+}
+body{background:radial-gradient(120% 60% at 50% 0%,#14324f 0%,#0a1420 60%) fixed,#0a1420}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{font-family:var(--font-body);margin:0;background:var(--bg);color:var(--ink);line-height:1.75;font-size:16px}
+main{max-width:760px;margin:0 auto;padding:0 16px 56px}
+a{color:var(--link)}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--focus);outline-offset:2px;border-radius:6px}
+.hero{position:relative;overflow:hidden;margin:0 -16px;padding:34px 24px 30px;background:var(--hero-grad);color:var(--hero-ink);border-radius:0 0 28px 28px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.hero h1{font-family:var(--font-head);font-weight:900;font-size:clamp(24px,6vw,34px);line-height:1.4;margin:10px 0 12px;letter-spacing:.02em}
+.hero p{margin:8px 0;color:var(--hero-sub)}
+.lang-switch{font-size:13px;color:var(--hero-sub);margin:0}
+.lang-switch a{color:var(--hero-ink);font-weight:700}
+h2{font-family:var(--font-head);font-weight:700;font-size:21px;margin:34px 0 10px;padding-left:12px;border-left:5px solid var(--accent);line-height:1.5}
+.theme-grid{list-style:none;padding:0;margin:18px 0 6px;display:grid;grid-template-columns:1fr;gap:12px}
+@media(min-width:640px){.theme-grid{grid-template-columns:1fr 1fr}}
+.theme-card{display:flex;align-items:center;gap:14px;background:var(--surface);border:1px solid var(--card-border);border-radius:var(--radius);padding:16px 18px;text-decoration:none;color:var(--ink);box-shadow:var(--shadow);transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease;position:relative}
+.theme-card::after{content:"›";position:absolute;right:16px;top:50%;transform:translateY(-50%);font-size:24px;font-weight:700;color:var(--accent);opacity:.65}
+.theme-card:hover,.theme-card:active{transform:translateY(-3px);border-color:var(--accent);box-shadow:var(--shadow-hover)}
+.theme-card .thumb{flex:0 0 auto;width:44px;height:auto;border-radius:7px;box-shadow:0 3px 6px rgba(0,0,0,.3)}
+.theme-card .tname{display:block;font-family:var(--font-head);font-weight:700;font-size:17px;line-height:1.5;padding-right:18px}
+.theme-card .tmeta{display:block;font-size:13px;color:var(--muted);padding-right:18px}
+.note{color:var(--muted);font-size:13px}
+.cta-card{background:var(--surface);border:1px solid var(--card-border);border-radius:22px;padding:24px 20px;margin:30px 0 8px;box-shadow:var(--shadow);text-align:center;position:relative;overflow:hidden}
+.cta-card::before{content:"";position:absolute;inset:0 0 auto 0;height:6px;background:linear-gradient(90deg,var(--accent),var(--accent-2))}
+.cta-card h3{font-family:var(--font-head);font-weight:900;font-size:20px;margin:6px 0 8px}
+.cta-card p{margin:6px 0 14px;color:var(--muted);font-size:15px}
+.btn{display:block;text-align:center;padding:16px 14px;border-radius:14px;text-decoration:none;font-weight:800;font-size:16px;margin:10px 0;min-height:52px;transition:transform .15s ease,box-shadow .15s ease,filter .15s ease}
+.btn:hover,.btn:active{transform:translateY(-2px);filter:brightness(1.06)}
+.btn-ios{background:linear-gradient(135deg,var(--btn1-a),var(--btn1-b));color:var(--btn1-ink);box-shadow:0 8px 20px var(--btn1-shadow)}
+.btn-android{background:linear-gradient(135deg,var(--btn2-a),var(--btn2-b));color:#fff;box-shadow:0 8px 20px var(--btn2-shadow)}
+.demo-link{display:inline-block;margin-top:4px;font-weight:700}
+@media(prefers-reduced-motion:reduce){.theme-card,.btn{transition:none}.theme-card:hover,.btn:hover{transform:none}}
+
+.q{background:var(--surface);border:1px solid var(--card-border);border-radius:var(--radius);padding:20px;margin:16px 0;box-shadow:var(--shadow)}
+.q h3{font-family:var(--font-head);font-weight:700;font-size:18px;line-height:1.55;margin:2px 0 10px}
+.q p{margin:8px 0}
+h3{font-family:var(--font-head)}
+ol.choices{padding-left:1.5em;margin:8px 0}
+ol.choices li{margin:5px 0}
+details{margin-top:12px;background:var(--panel);border-radius:10px;padding:12px 14px}
+details p{margin:8px 0}
+summary{cursor:pointer;font-weight:700;color:var(--accent)}
+main ul:not(.theme-grid){padding-left:1.35em}
+main ul:not(.theme-grid)>li{margin:6px 0}
+main ul:not(.theme-grid)>li::marker{color:var(--accent);font-weight:700}
+table{border-collapse:collapse;width:100%;margin:14px 0;font-size:14.5px}
+th,td{border:1px solid var(--card-border);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--panel);font-family:var(--font-head);font-weight:700}
+.hero .note{color:var(--hero-sub)}
+.dora-line{display:flex;align-items:center;gap:8px;font-weight:700;margin:8px 0}
+.hand{display:flex;flex-wrap:nowrap;justify-content:center;gap:2px;background:radial-gradient(120% 90% at 50% 0%,#2c8a4e 0%,#1f7a41 60%,#176335 100%);border-radius:12px;padding:12px 8px;margin:10px 0 6px}
+.tile{width:13.4%;max-width:48px;line-height:0}
+.tile img{width:100%;height:auto;display:block;border-radius:5px;box-shadow:0 2px 3px rgba(0,0,0,.35)}
+.tile.small{width:30px;max-width:30px}
+.hand-text{font-size:13px;color:var(--muted);margin:4px 0 10px}
+</style>
 </head>
 <body>
-<main>
-<p class="note lang-switch"><a href="../../mechanics-advanced/">日本語</a> | English | <a href="../../es/mechanics-advanced/">Español</a> | <a href="../../fr/mechanics-advanced/">Français</a> | <a href="../../ko/mechanics-advanced/">한국어</a> | <a href="../../pt/mechanics-advanced/">Português</a> | <a href="../../zh-hans/mechanics-advanced/">简体中文</a> | <a href="../../zh-hant/mechanics-advanced/">繁體中文</a></p>
+<main><div class="hero"><p class="note lang-switch"><a href="../../mechanics-advanced/">日本語</a> | English | <a href="../../es/mechanics-advanced/">Español</a> | <a href="../../fr/mechanics-advanced/">Français</a> | <a href="../../ko/mechanics-advanced/">한국어</a> | <a href="../../pt/mechanics-advanced/">Português</a> | <a href="../../zh-hans/mechanics-advanced/">简体中文</a> | <a href="../../zh-hant/mechanics-advanced/">繁體中文</a></p></div>
 <h1>Baseball Umpire Quiz [Umpire Mechanics: Advanced] 5 Practice Questions (with Explanations)</h1>
 <p>This topic has 50 questions in total. The first 5 are published here on the web. The rest are in the app (free).</p>
-<p>Practice questions on Umpire Mechanics: Advanced. Think first, then open “Answer &amp; key points” to check yourself.</p>
+<p>Practice questions on Umpire Mechanics: Advanced. Think first, then open “Answer & key points” to check yourself.</p>
 <section class="q">
 <h3>【Umpire Mechanics: Advanced】With no runners on base, where should the 1st base umpire stand?</h3>
 <ol class="choices">
 <li>Beside home plate</li>
 <li>Right next to 1st base</li>
-<li>Outside the foul line, behind 1st base (the &#x27;A&#x27; position). This lets you see both the batted ball and the runner.</li>
-<li>Beside the pitcher&#x27;s mound</li>
+<li>Outside the foul line, behind 1st base (the 'A' position). This lets you see both the batted ball and the runner.</li>
+<li>Beside the pitcher's mound</li>
 </ol>
 <details>
-<summary>See the answer &amp; key points</summary>
-<p><strong>Answer: ③ Outside the foul line, behind 1st base (the &#x27;A&#x27; position). This lets you see both the batted ball and the runner.</strong></p>
-<p>With no runners on base (the &#x27;A&#x27; position), the 1st base umpire stands just outside the foul line, slightly behind 1st base. From here you can watch both the fair/foul call and the batter-runner reaching first at the same time. This is the most basic of all base umpire positions!</p>
+<summary>See the answer & key points</summary>
+<p><strong>Answer: ③ Outside the foul line, behind 1st base (the 'A' position). This lets you see both the batted ball and the runner.</strong></p>
+<p>With no runners on base (the 'A' position), the 1st base umpire stands just outside the foul line, slightly behind 1st base. From here you can watch both the fair/foul call and the batter-runner reaching first at the same time. This is the most basic of all base umpire positions!</p>
 <p class="note">Topic: Base Umpire Positioning (A Position)</p>
 <p class="note">More questions, all stages and rank evaluation are in the app (all 400 questions, free).</p>
 </details>
@@ -48,14 +131,14 @@
 <h3>【Umpire Mechanics: Advanced】With a runner on 1st base, where should the 1st base umpire stand?</h3>
 <ol class="choices">
 <li>Right next to 2nd base</li>
-<li>Near the edge of the infield grass, roughly halfway between 1st and 2nd, slightly toward 1st (the &#x27;B&#x27; position). This lets you watch both pickoffs and ground balls.</li>
+<li>Near the edge of the infield grass, roughly halfway between 1st and 2nd, slightly toward 1st (the 'B' position). This lets you watch both pickoffs and ground balls.</li>
 <li>Between home plate and the pitcher</li>
 <li>Outside the foul line (same as the A position)</li>
 </ol>
 <details>
-<summary>See the answer &amp; key points</summary>
-<p><strong>Answer: ② Near the edge of the infield grass, roughly halfway between 1st and 2nd, slightly toward 1st (the &#x27;B&#x27; position). This lets you watch both pickoffs and ground balls.</strong></p>
-<p>With a runner on 1st (the &#x27;B&#x27; position), the 1st base umpire moves to the edge of the infield grass, roughly between 1st and 2nd base. From here you can see pickoff throws to 1st, force plays on ground balls, and the runner&#x27;s movement. It&#x27;s a position further into the infield than &#x27;A&#x27;!</p>
+<summary>See the answer & key points</summary>
+<p><strong>Answer: ② Near the edge of the infield grass, roughly halfway between 1st and 2nd, slightly toward 1st (the 'B' position). This lets you watch both pickoffs and ground balls.</strong></p>
+<p>With a runner on 1st (the 'B' position), the 1st base umpire moves to the edge of the infield grass, roughly between 1st and 2nd base. From here you can see pickoff throws to 1st, force plays on ground balls, and the runner's movement. It's a position further into the infield than 'A'!</p>
 <p class="note">Topic: Base Umpire Positioning (B Position)</p>
 <p class="note">More questions, all stages and rank evaluation are in the app (all 400 questions, free).</p>
 </details>
@@ -66,12 +149,12 @@
 <li>Inside 1st base</li>
 <li>In front of the outfield fence</li>
 <li>Right next to 3rd base</li>
-<li>Near the edge of the infield grass, closer to 2nd base (the &#x27;C&#x27; position). This gives a wide view of both the runner on 2nd and the batted ball.</li>
+<li>Near the edge of the infield grass, closer to 2nd base (the 'C' position). This gives a wide view of both the runner on 2nd and the batted ball.</li>
 </ol>
 <details>
-<summary>See the answer &amp; key points</summary>
-<p><strong>Answer: ④ Near the edge of the infield grass, closer to 2nd base (the &#x27;C&#x27; position). This gives a wide view of both the runner on 2nd and the batted ball.</strong></p>
-<p>With a runner on 2nd, or multiple runners (the &#x27;C&#x27; position), the 1st base umpire moves even further into the infield than the B position, closer to 2nd base. You track the runner on 2nd while covering plays at both 1st and 2nd. The more runners there are, the further into the infield a base umpire moves -- that&#x27;s the basic principle!</p>
+<summary>See the answer & key points</summary>
+<p><strong>Answer: ④ Near the edge of the infield grass, closer to 2nd base (the 'C' position). This gives a wide view of both the runner on 2nd and the batted ball.</strong></p>
+<p>With a runner on 2nd, or multiple runners (the 'C' position), the 1st base umpire moves even further into the infield than the B position, closer to 2nd base. You track the runner on 2nd while covering plays at both 1st and 2nd. The more runners there are, the further into the infield a base umpire moves -- that's the basic principle!</p>
 <p class="note">Topic: Base Umpire Positioning (C Position)</p>
 <p class="note">More questions, all stages and rank evaluation are in the app (all 400 questions, free).</p>
 </details>
@@ -82,32 +165,32 @@
 <li>If the ball is hit fair, move toward 1st base to help confirm the batter-runner reaching 1st.</li>
 <li>Stay motionless behind home plate</li>
 <li>Sprint toward the outfield</li>
-<li>Head toward the pitcher&#x27;s mound</li>
+<li>Head toward the pitcher's mound</li>
 </ol>
 <details>
-<summary>See the answer &amp; key points</summary>
+<summary>See the answer & key points</summary>
 <p><strong>Answer: ① If the ball is hit fair, move toward 1st base to help confirm the batter-runner reaching 1st.</strong></p>
-<p>With no runners on and a ball in play, the plate umpire moves toward 1st base to help cover the batter-runner reaching 1st. On a ball hit to the outfield, the plate umpire may even move up near 1st base to help make the call. &#x27;Don&#x27;t just stand still -- move&#x27; is the basic mindset for a plate umpire!</p>
+<p>With no runners on and a ball in play, the plate umpire moves toward 1st base to help cover the batter-runner reaching 1st. On a ball hit to the outfield, the plate umpire may even move up near 1st base to help make the call. 'Don't just stand still -- move' is the basic mindset for a plate umpire!</p>
 <p class="note">Topic: Plate Umpire Movement Basics</p>
 <p class="note">More questions, all stages and rank evaluation are in the app (all 400 questions, free).</p>
 </details>
 </section>
 <section class="q">
-<h3>【Umpire Mechanics: Advanced】With a runner on 3rd base, the batter puts the ball in play. What is the plate umpire&#x27;s top priority?</h3>
+<h3>【Umpire Mechanics: Advanced】With a runner on 3rd base, the batter puts the ball in play. What is the plate umpire's top priority?</h3>
 <ol class="choices">
 <li>Checking the scoreboard</li>
 <li>Confirming whether the runner from 3rd touched home plate (confirming whether a run scored).</li>
 <li>Whether the batter-runner reaches 1st base</li>
-<li>The outfielders&#x27; defensive positioning</li>
+<li>The outfielders' defensive positioning</li>
 </ol>
 <details>
-<summary>See the answer &amp; key points</summary>
+<summary>See the answer & key points</summary>
 <p><strong>Answer: ② Confirming whether the runner from 3rd touched home plate (confirming whether a run scored).</strong></p>
-<p>With a runner on 3rd, the plate umpire&#x27;s top priority is confirming whether that runner touched home plate. Since a run is only official once home is touched, the plate umpire stays near home to visually confirm the runner&#x27;s arrival. This is the main reason the plate umpire stays close to home plate!</p>
+<p>With a runner on 3rd, the plate umpire's top priority is confirming whether that runner touched home plate. Since a run is only official once home is touched, the plate umpire stays near home to visually confirm the runner's arrival. This is the main reason the plate umpire stays close to home plate!</p>
 <p class="note">Topic: Plate Umpire Movement Basics</p>
 <p class="note">More questions, all stages and rank evaluation are in the app (all 400 questions, free).</p>
 </details>
-</section><section class="q">
+</section><section class="cta-card">
 <h3>Continue free in the app</h3>
 <p>All 400 questions, real-game case studies, mechanics explanations and rank evaluation are in the app. 10 questions per round — learn in your spare moments.</p>
 <a class="btn btn-ios" href="https://apps.apple.com/jp/app/id6781081391?pt=129007059&ct=seo_umpire_mechanics-advanced_en&mt=8">Download on the App Store</a>

@@ -20,14 +20,97 @@
 <meta property="og:description" content="Baseball Umpire Quiz – 5 practice questions on Advanced Rules, published free (this topic has 50 questions in total). Answers and key-point explanations included. All 400 questions are in the app.">
 <meta property="og:url" content="https://millegrains.github.io/sns-cards/umpire/en/advanced-rules/">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Quiz", "name": "Baseball Umpire Quiz [Advanced Rules] 5 Practice Questions (with Explanations)", "about": "Advanced Rules", "inLanguage": "en", "hasPart": [{"@type": "Question", "eduQuestionType": "Multiple choice", "text": "2 outs, bases loaded. Batter strikes out swinging but the catcher drops the ball. The catcher picks it up and simply steps on home plate. What happens?", "acceptedAnswer": {"@type": "Answer", "text": "The runner from 3rd is forced out for the 3rd out. No runs score."}}, {"@type": "Question", "eduQuestionType": "Multiple choice", "text": "The batter hits a Home Run but gets so excited they accidentally run past the runner ahead of them on the bases. What happens?", "acceptedAnswer": {"@type": "Answer", "text": "The batter who passed the runner is Out. The preceding runner's run counts."}}, {"@type": "Question", "eduQuestionType": "Multiple choice", "text": "A sharp grounder goes completely through an infielder's legs (not the pitcher) and immediately strikes the runner behind them. What is the call?", "acceptedAnswer": {"@type": "Answer", "text": "Live ball (Play continues). No interference."}}, {"@type": "Question", "eduQuestionType": "Multiple choice", "text": "An outfielder catches a fly ball, takes two steps, and then drops the ball while trying to transfer it to their throwing hand. What is the call?", "acceptedAnswer": {"@type": "Answer", "text": "Batter is Out (It is considered a valid catch)."}}, {"@type": "Question", "eduQuestionType": "Multiple choice", "text": "Runner on 2nd steals 3rd. The batter swings and misses, but loses their balance and bumps into the catcher, delaying the throw. What happens?", "acceptedAnswer": {"@type": "Answer", "text": "Batter is Out for interference. Runner returns to 2nd."}}]}</script>
-<style>body{font-family:-apple-system,'Segoe UI',Roboto,Arial,sans-serif;margin:0;background:#0f172a;color:#f8fafc;line-height:1.7}main{max-width:720px;margin:0 auto;padding:24px 16px 48px}a{color:#93c5fd}.q{background:#1e293b;border:1px solid #334155;border-radius:16px;padding:20px;margin:16px 0}ol.choices{padding-left:1.4em}details{margin-top:12px;background:#0f172a;border-radius:8px;padding:12px}.btn{display:block;text-align:center;padding:14px;border-radius:12px;text-decoration:none;font-weight:700;margin:8px 0}.btn-ios{background:#2563eb;color:#fff}.btn-android{background:#10b981;color:#fff}.note{color:#94a3b8;font-size:13px}.lang-switch{margin-bottom:8px}</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap" rel="stylesheet">
+<style>:root{--font-head:'Zen Kaku Gothic New','Hiragino Kaku Gothic ProN','Noto Sans JP',sans-serif;--font-body:'Zen Kaku Gothic New','Hiragino Kaku Gothic ProN','Noto Sans JP',sans-serif;}
+:root{
+--bg:#0a1420;
+--ink:#eef4fa;
+--muted:#9db4c8;
+--link:#7cc4ff;
+--surface:#12283d;
+--card-border:rgba(124,196,255,.25);
+--accent:#e8b93c;
+--accent-2:#3fa7f5;
+--focus:#ffd75e;
+--hero-grad:linear-gradient(160deg,#1d4e79 0%,#123453 55%,#0a1c30 100%);
+--hero-ink:#ffffff;
+--hero-sub:#c3d9ec;
+--panel:rgba(0,0,0,.3);
+--radius:16px;
+--shadow:0 4px 14px rgba(0,0,0,.35);
+--shadow-hover:0 12px 26px rgba(0,0,0,.45);
+--btn1-a:#ffd75e;
+--btn1-b:#dfa51f;
+--btn1-ink:#33270a;
+--btn1-shadow:rgba(223,165,31,.35);
+--btn2-a:#2f8fdd;
+--btn2-b:#1d5fa8;
+--btn2-shadow:rgba(29,95,168,.4);
+}
+body{background:radial-gradient(120% 60% at 50% 0%,#14324f 0%,#0a1420 60%) fixed,#0a1420}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{font-family:var(--font-body);margin:0;background:var(--bg);color:var(--ink);line-height:1.75;font-size:16px}
+main{max-width:760px;margin:0 auto;padding:0 16px 56px}
+a{color:var(--link)}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--focus);outline-offset:2px;border-radius:6px}
+.hero{position:relative;overflow:hidden;margin:0 -16px;padding:34px 24px 30px;background:var(--hero-grad);color:var(--hero-ink);border-radius:0 0 28px 28px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.hero h1{font-family:var(--font-head);font-weight:900;font-size:clamp(24px,6vw,34px);line-height:1.4;margin:10px 0 12px;letter-spacing:.02em}
+.hero p{margin:8px 0;color:var(--hero-sub)}
+.lang-switch{font-size:13px;color:var(--hero-sub);margin:0}
+.lang-switch a{color:var(--hero-ink);font-weight:700}
+h2{font-family:var(--font-head);font-weight:700;font-size:21px;margin:34px 0 10px;padding-left:12px;border-left:5px solid var(--accent);line-height:1.5}
+.theme-grid{list-style:none;padding:0;margin:18px 0 6px;display:grid;grid-template-columns:1fr;gap:12px}
+@media(min-width:640px){.theme-grid{grid-template-columns:1fr 1fr}}
+.theme-card{display:flex;align-items:center;gap:14px;background:var(--surface);border:1px solid var(--card-border);border-radius:var(--radius);padding:16px 18px;text-decoration:none;color:var(--ink);box-shadow:var(--shadow);transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease;position:relative}
+.theme-card::after{content:"›";position:absolute;right:16px;top:50%;transform:translateY(-50%);font-size:24px;font-weight:700;color:var(--accent);opacity:.65}
+.theme-card:hover,.theme-card:active{transform:translateY(-3px);border-color:var(--accent);box-shadow:var(--shadow-hover)}
+.theme-card .thumb{flex:0 0 auto;width:44px;height:auto;border-radius:7px;box-shadow:0 3px 6px rgba(0,0,0,.3)}
+.theme-card .tname{display:block;font-family:var(--font-head);font-weight:700;font-size:17px;line-height:1.5;padding-right:18px}
+.theme-card .tmeta{display:block;font-size:13px;color:var(--muted);padding-right:18px}
+.note{color:var(--muted);font-size:13px}
+.cta-card{background:var(--surface);border:1px solid var(--card-border);border-radius:22px;padding:24px 20px;margin:30px 0 8px;box-shadow:var(--shadow);text-align:center;position:relative;overflow:hidden}
+.cta-card::before{content:"";position:absolute;inset:0 0 auto 0;height:6px;background:linear-gradient(90deg,var(--accent),var(--accent-2))}
+.cta-card h3{font-family:var(--font-head);font-weight:900;font-size:20px;margin:6px 0 8px}
+.cta-card p{margin:6px 0 14px;color:var(--muted);font-size:15px}
+.btn{display:block;text-align:center;padding:16px 14px;border-radius:14px;text-decoration:none;font-weight:800;font-size:16px;margin:10px 0;min-height:52px;transition:transform .15s ease,box-shadow .15s ease,filter .15s ease}
+.btn:hover,.btn:active{transform:translateY(-2px);filter:brightness(1.06)}
+.btn-ios{background:linear-gradient(135deg,var(--btn1-a),var(--btn1-b));color:var(--btn1-ink);box-shadow:0 8px 20px var(--btn1-shadow)}
+.btn-android{background:linear-gradient(135deg,var(--btn2-a),var(--btn2-b));color:#fff;box-shadow:0 8px 20px var(--btn2-shadow)}
+.demo-link{display:inline-block;margin-top:4px;font-weight:700}
+@media(prefers-reduced-motion:reduce){.theme-card,.btn{transition:none}.theme-card:hover,.btn:hover{transform:none}}
+
+.q{background:var(--surface);border:1px solid var(--card-border);border-radius:var(--radius);padding:20px;margin:16px 0;box-shadow:var(--shadow)}
+.q h3{font-family:var(--font-head);font-weight:700;font-size:18px;line-height:1.55;margin:2px 0 10px}
+.q p{margin:8px 0}
+h3{font-family:var(--font-head)}
+ol.choices{padding-left:1.5em;margin:8px 0}
+ol.choices li{margin:5px 0}
+details{margin-top:12px;background:var(--panel);border-radius:10px;padding:12px 14px}
+details p{margin:8px 0}
+summary{cursor:pointer;font-weight:700;color:var(--accent)}
+main ul:not(.theme-grid){padding-left:1.35em}
+main ul:not(.theme-grid)>li{margin:6px 0}
+main ul:not(.theme-grid)>li::marker{color:var(--accent);font-weight:700}
+table{border-collapse:collapse;width:100%;margin:14px 0;font-size:14.5px}
+th,td{border:1px solid var(--card-border);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--panel);font-family:var(--font-head);font-weight:700}
+.hero .note{color:var(--hero-sub)}
+.dora-line{display:flex;align-items:center;gap:8px;font-weight:700;margin:8px 0}
+.hand{display:flex;flex-wrap:nowrap;justify-content:center;gap:2px;background:radial-gradient(120% 90% at 50% 0%,#2c8a4e 0%,#1f7a41 60%,#176335 100%);border-radius:12px;padding:12px 8px;margin:10px 0 6px}
+.tile{width:13.4%;max-width:48px;line-height:0}
+.tile img{width:100%;height:auto;display:block;border-radius:5px;box-shadow:0 2px 3px rgba(0,0,0,.35)}
+.tile.small{width:30px;max-width:30px}
+.hand-text{font-size:13px;color:var(--muted);margin:4px 0 10px}
+</style>
 </head>
 <body>
-<main>
-<p class="note lang-switch"><a href="../../advanced-rules/">日本語</a> | English | <a href="../../es/advanced-rules/">Español</a> | <a href="../../fr/advanced-rules/">Français</a> | <a href="../../ko/advanced-rules/">한국어</a> | <a href="../../pt/advanced-rules/">Português</a> | <a href="../../zh-hans/advanced-rules/">简体中文</a> | <a href="../../zh-hant/advanced-rules/">繁體中文</a></p>
+<main><div class="hero"><p class="note lang-switch"><a href="../../advanced-rules/">日本語</a> | English | <a href="../../es/advanced-rules/">Español</a> | <a href="../../fr/advanced-rules/">Français</a> | <a href="../../ko/advanced-rules/">한국어</a> | <a href="../../pt/advanced-rules/">Português</a> | <a href="../../zh-hans/advanced-rules/">简体中文</a> | <a href="../../zh-hant/advanced-rules/">繁體中文</a></p></div>
 <h1>Baseball Umpire Quiz [Advanced Rules] 5 Practice Questions (with Explanations)</h1>
 <p>This topic has 50 questions in total. The first 5 are published here on the web. The rest are in the app (free).</p>
-<p>Practice questions on Advanced Rules. Think first, then open “Answer &amp; key points” to check yourself.</p>
+<p>Practice questions on Advanced Rules. Think first, then open “Answer & key points” to check yourself.</p>
 <section class="q">
 <h3>【Advanced Rules】2 outs, bases loaded. Batter strikes out swinging but the catcher drops the ball. The catcher picks it up and simply steps on home plate. What happens?</h3>
 <ol class="choices">
@@ -37,7 +120,7 @@
 <li>Re-do.</li>
 </ol>
 <details>
-<summary>See the answer &amp; key points</summary>
+<summary>See the answer & key points</summary>
 <p><strong>Answer: ③ The runner from 3rd is forced out for the 3rd out. No runs score.</strong></p>
 <p>With 2 outs and bases loaded, a dropped 3rd strike creates a force situation for all runners. Stepping on home plate forces out the runner coming from 3rd.</p>
 <p class="note">More questions, all stages and rank evaluation are in the app (all 400 questions, free).</p>
@@ -46,20 +129,20 @@
 <section class="q">
 <h3>【Advanced Rules】The batter hits a Home Run but gets so excited they accidentally run past the runner ahead of them on the bases. What happens?</h3>
 <ol class="choices">
-<li>The batter who passed the runner is Out. The preceding runner&#x27;s run counts.</li>
+<li>The batter who passed the runner is Out. The preceding runner's run counts.</li>
 <li>Both runs score.</li>
 <li>Both runners are out.</li>
 <li>Re-do.</li>
 </ol>
 <details>
-<summary>See the answer &amp; key points</summary>
-<p><strong>Answer: ① The batter who passed the runner is Out. The preceding runner&#x27;s run counts.</strong></p>
+<summary>See the answer & key points</summary>
+<p><strong>Answer: ① The batter who passed the runner is Out. The preceding runner's run counts.</strong></p>
 <p>Passing a preceding runner is an automatic out for the trailing runner, even on a home run. Any runners ahead of them can still score safely.</p>
 <p class="note">More questions, all stages and rank evaluation are in the app (all 400 questions, free).</p>
 </details>
 </section>
 <section class="q">
-<h3>【Advanced Rules】A sharp grounder goes completely through an infielder&#x27;s legs (not the pitcher) and immediately strikes the runner behind them. What is the call?</h3>
+<h3>【Advanced Rules】A sharp grounder goes completely through an infielder's legs (not the pitcher) and immediately strikes the runner behind them. What is the call?</h3>
 <ol class="choices">
 <li>Dead ball.</li>
 <li>Batter is out.</li>
@@ -67,7 +150,7 @@
 <li>Runner is out.</li>
 </ol>
 <details>
-<summary>See the answer &amp; key points</summary>
+<summary>See the answer & key points</summary>
 <p><strong>Answer: ③ Live ball (Play continues). No interference.</strong></p>
 <p>If a batted ball strikes a runner AFTER it has passed an infielder and no other infielder has a chance to make a play, it is not interference.</p>
 <p class="note">More questions, all stages and rank evaluation are in the app (all 400 questions, free).</p>
@@ -82,9 +165,9 @@
 <li>Batter is Out (It is considered a valid catch).</li>
 </ol>
 <details>
-<summary>See the answer &amp; key points</summary>
+<summary>See the answer & key points</summary>
 <p><strong>Answer: ④ Batter is Out (It is considered a valid catch).</strong></p>
-<p>If a fielder secures the catch and drops the ball during the subsequent &#x27;voluntary and intentional release&#x27; (like transferring to throw), the catch is still valid.</p>
+<p>If a fielder secures the catch and drops the ball during the subsequent 'voluntary and intentional release' (like transferring to throw), the catch is still valid.</p>
 <p class="note">More questions, all stages and rank evaluation are in the app (all 400 questions, free).</p>
 </details>
 </section>
@@ -97,12 +180,12 @@
 <li>Live ball, play continues.</li>
 </ol>
 <details>
-<summary>See the answer &amp; key points</summary>
+<summary>See the answer & key points</summary>
 <p><strong>Answer: ② Batter is Out for interference. Runner returns to 2nd.</strong></p>
-<p>If the batter interferes with the catcher&#x27;s ability to throw out a stealing runner, the batter is called out and the runner must return to their original base.</p>
+<p>If the batter interferes with the catcher's ability to throw out a stealing runner, the batter is called out and the runner must return to their original base.</p>
 <p class="note">More questions, all stages and rank evaluation are in the app (all 400 questions, free).</p>
 </details>
-</section><section class="q">
+</section><section class="cta-card">
 <h3>Continue free in the app</h3>
 <p>All 400 questions, real-game case studies, mechanics explanations and rank evaluation are in the app. 10 questions per round — learn in your spare moments.</p>
 <a class="btn btn-ios" href="https://apps.apple.com/jp/app/id6781081391?pt=129007059&ct=seo_umpire_advanced-rules_en&mt=8">Download on the App Store</a>
