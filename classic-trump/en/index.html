@@ -1,4 +1,7 @@
 <!DOCTYPE html>
+
+
+
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -13,6 +16,9 @@
 <meta property="og:title" content="Daifugou, Old Maid & Sevens — Rules Guide | Classic Trump">
 <meta property="og:description" content="Rules and winning tips for three classic card games: Daifugou (Japan's famous climbing game), Old Maid, and Sevens. Local rules like Revolution, 8-End and Miyako-ochi, Old Maid strategy, and how to use your 3 passes in Sevens — as played in the Classic Trump app.">
 <meta property="og:url" content="https://millegrains.github.io/sns-cards/classic-trump/en/">
+<meta property="og:image" content="https://millegrains.github.io/sns-cards/classic-trump/en/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://millegrains.github.io/sns-cards/classic-trump/en/og.png">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Daifugou, Old Maid & Sevens — Rules Guide", "headline": "Daifugou, Old Maid & Sevens — Rules Guide | Classic Trump", "description": "Rules and winning tips for three classic card games: Daifugou (Japan's famous climbing game), Old Maid, and Sevens. Local rules like Revolution, 8-End and Miyako-ochi, Old Maid strategy, and how to use your 3 passes in Sevens — as played in the Classic Trump app.", "inLanguage": "en", "url": "https://millegrains.github.io/sns-cards/classic-trump/en/", "itemListElement": [{"@type": "ListItem", "position": 1, "url": "https://millegrains.github.io/sns-cards/classic-trump/en/daifugo-rules/"}, {"@type": "ListItem", "position": 2, "url": "https://millegrains.github.io/sns-cards/classic-trump/en/daifugo-local-rules/"}, {"@type": "ListItem", "position": 3, "url": "https://millegrains.github.io/sns-cards/classic-trump/en/babanuki/"}, {"@type": "ListItem", "position": 4, "url": "https://millegrains.github.io/sns-cards/classic-trump/en/shichinarabe/"}, {"@type": "ListItem", "position": 5, "url": "https://millegrains.github.io/sns-cards/classic-trump/en/which-game/"}, {"@type": "ListItem", "position": 6, "url": "https://millegrains.github.io/sns-cards/classic-trump/en/glossary/"}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -102,10 +108,29 @@ th{background:var(--panel);font-family:var(--font-head);font-weight:700}
 .tile img{width:100%;height:auto;display:block;border-radius:5px;box-shadow:0 2px 3px rgba(0,0,0,.35)}
 .tile.small{width:30px;max-width:30px}
 .hand-text{font-size:13px;color:var(--muted);margin:4px 0 10px}
+
+.hero .app-icon{float:right;width:82px;height:82px;border-radius:19px;margin:2px 0 10px 14px;box-shadow:0 6px 16px rgba(0,0,0,.35);background:#fff;position:relative;z-index:2}
+.cta-media{display:flex;justify-content:center;align-items:flex-end;gap:16px;margin:12px 0 16px}
+.cta-media .cta-icon{width:72px;height:72px;border-radius:16px;box-shadow:0 4px 10px rgba(0,0,0,.25);background:#fff}
+.cta-media .cta-shot{height:180px;width:auto;max-width:48%;object-fit:cover;object-position:top center;border-radius:12px;box-shadow:0 6px 14px rgba(0,0,0,.28);background:#fff}
+@media(max-width:480px){.hero .app-icon{width:68px;height:68px;border-radius:15px}.cta-media .cta-shot{height:150px}}
+
+.hero-visual{margin:20px 0 2px;text-align:center}
+.hero-visual .hero-phone{display:block;margin:0 auto;width:min(218px,60vw);height:auto;border-radius:26px;border:5px solid rgba(12,12,18,.9);box-shadow:0 18px 36px rgba(0,0,0,.4);background:#111}
+.hero-visual .hero-banner{display:block;width:100%;height:auto;border-radius:16px;box-shadow:0 14px 30px rgba(0,0,0,.35)}
+.hero-shot-sm{float:right;clear:right;width:92px;height:auto;border-radius:15px;border:3px solid rgba(12,12,18,.88);box-shadow:0 8px 18px rgba(0,0,0,.35);margin:10px 0 8px 12px;position:relative;z-index:2}
+.hero-banner-sm{display:block;width:min(340px,86%);height:auto;border-radius:12px;box-shadow:0 10px 22px rgba(0,0,0,.32);margin:16px auto 2px}
+@media(max-width:480px){.hero-shot-sm{width:78px;border-radius:12px}}
+
+.mg-lang-banner{margin:0 -16px;padding:9px 46px 9px 14px;background:var(--hero-grad);color:var(--hero-ink);font-size:13.5px;line-height:1.5;text-align:center;position:relative;box-shadow:0 4px 14px rgba(0,0,0,.18)}
+.mg-lang-banner a{color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.mg-lang-banner button{position:absolute;right:10px;top:50%;transform:translateY(-50%);width:30px;height:30px;padding:0;border:0;border-radius:50%;background:rgba(255,255,255,.2);color:inherit;font-size:16px;line-height:1;cursor:pointer}
+
+.hero-visual .hero-fg{display:block;width:100%;height:auto;border-radius:16px;box-shadow:0 14px 30px rgba(0,0,0,.35)}
 </style>
 </head>
 <body>
-<main><div class="hero"><p class="note lang-switch">日本語版: <a href="../../">大富豪・ババ抜き・七並べのルールまとめ（日本語）</a></p></div>
+<main><div class="hero"><img class="app-icon" src="../assets/icon.jpg" alt=""><p class="note lang-switch">日本語版: <a href="../../">大富豪・ババ抜き・七並べのルールまとめ（日本語）</a></p><div class="hero-visual"><img class="hero-fg" src="../assets/feature-graphic.jpg" alt=""></div></div>
 <h1>Daifugou, Old Maid & Sevens — Rules Guide</h1>
 <p>This page collects the rules and winning tips for three classic card games, explained using the rules of the app Classic Trump, which bundles Daifugou, Old Maid, and Sevens into one app. You play solo against 3 CPU characters.</p>
 <h2>Three classic card games</h2>
@@ -122,12 +147,60 @@ th{background:var(--panel);font-family:var(--font-head);font-weight:700}
 <ul class="theme-grid"><li><a href="which-game/" class="theme-card"><span><span class="tname">Daifugou, Old Maid or Sevens — Which Should You Play Today?</span></span></a></li><li><a href="glossary/" class="theme-card"><span><span class="tname">Daifugou Glossary — Miyako-ochi, Spade 3 Counter, Forbidden Finish</span></span></a></li></ul>
 <h2>Play in the app</h2>
 <section class="cta-card">
-<h3>Play these exact rules in the app</h3>
+<h3>Play these exact rules in the app</h3><div class="cta-media"><img class="cta-icon" src="../assets/icon.jpg" alt=""><img class="cta-shot" src="../assets/shot1.jpg" alt=""></div>
 <p>Classic Trump packs three games — Daifugou, Old Maid, and Sevens — into one app, played against 3 CPU characters with distinct personalities. The Daifugou local rules explained here (Revolution, 8-End, Spade 3 Counter, Suit Lock, Miyako-ochi, and Forbidden Finish) are ON by default and can each be switched ON/OFF in the settings. The Sevens rule of "up to 3 passes, eliminated on the 4th" is exactly how the app plays, too.</p>
 <a class="btn btn-ios" href="https://apps.apple.com/jp/app/id6804592068?pt=129007059&ct=seo_classic-trump_hub_en&mt=8">Open in the App Store (Classic Trump)</a>
 <a class="btn btn-android" href="https://play.google.com/store/apps/details?id=com.millegrains.daifugou&referrer=utm_source%3Dgoogle%26utm_medium%3Dorganic%26utm_campaign%3Dseo_classic-trump_hub_en">Open in Google Play (Daifugou)</a>
 <p class="note">*The Android version is Daifugou only. Old Maid and Sevens are included in the iOS version.</p>
 </section>
 </main>
-</body>
+<script id="mg-lang-banner">
+(function(){
+var KEY="mgLangBannerOff";
+try{if(localStorage.getItem(KEY))return;}catch(e){}
+var MAP={"ja": "https://millegrains.github.io/sns-cards/classic-trump/", "en": "https://millegrains.github.io/sns-cards/classic-trump/en/"};
+var CUR="en";
+var MSG={"ja": "このページは日本語でもご覧いただけます", "en": "This page is available in English", "es": "Esta página está disponible en español", "fr": "Cette page est disponible en français", "ko": "이 페이지는 한국어로도 볼 수 있습니다", "pt": "Esta página está disponível em português", "zh-hans": "本页有简体中文版", "zh-hant": "本頁有繁體中文版", "zh": "本頁有繁體中文版"};
+function match(b){
+  if(MAP[b])return b;
+  if(b.indexOf("zh")===0){
+    if(/(^|-)(tw|hk|mo)$/.test(b)||b.indexOf("hant")>-1){if(MAP["zh-hant"])return "zh-hant";}
+    if(/(^|-)(cn|sg)$/.test(b)||b.indexOf("hans")>-1){if(MAP["zh-hans"])return "zh-hans";}
+    if(MAP["zh-hant"])return "zh-hant";
+    if(MAP["zh-hans"])return "zh-hans";
+    if(MAP["zh"])return "zh";
+  }
+  var p=b.split("-")[0];
+  if(MAP[p])return p;
+  for(var k in MAP){if(k.split("-")[0]===p)return k;}
+  return null;
+}
+var langs=(navigator.languages&&navigator.languages.length)?navigator.languages:[navigator.language||""];
+var target=null;
+for(var i=0;i<langs.length;i++){
+  var b=(langs[i]||"").toLowerCase().replace("_","-");
+  if(!b)continue;
+  var m=match(b);
+  if(m){target=(m===CUR)?null:m;break;}
+}
+if(!target)return;
+var main=document.querySelector("main")||document.body;
+var bar=document.createElement("div");
+bar.className="mg-lang-banner";
+var a=document.createElement("a");
+a.href=MAP[target];
+a.textContent=(MSG[target]||MSG.en)+" \u2192";
+var x=document.createElement("button");
+x.type="button";
+x.setAttribute("aria-label","Close");
+x.textContent="\u00d7";
+x.onclick=function(){
+  try{localStorage.setItem(KEY,"1");}catch(e){}
+  if(bar.parentNode)bar.parentNode.removeChild(bar);
+};
+bar.appendChild(a);
+bar.appendChild(x);
+main.insertBefore(bar,main.firstChild);
+})();
+</script></body>
 </html>
