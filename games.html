@@ -8,11 +8,11 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Millegrains Games">
   <meta property="og:title" content="Millegrains Games｜Free Game Apps">
-  <meta property="og:description" content="Solo Mahjong, Retro Baseball Board, Daifugou, Horse Racing. All free to play.">
+  <meta property="og:description" content="Solo Mahjong, Retro Baseball Board, Daifugou, Horse Racing, Baseball Umpire Quiz. All free to play.">
   <meta property="og:url" content="https://millegrains.github.io/sns-cards/games.html">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Millegrains Games｜Free Game Apps">
-  <meta name="twitter:description" content="Solo Mahjong, Retro Baseball Board, Daifugou, Horse Racing. All free to play.">
+  <meta name="twitter:description" content="Solo Mahjong, Retro Baseball Board, Daifugou, Horse Racing, Baseball Umpire Quiz. All free to play.">
 
   <style>
     body {
@@ -47,6 +47,7 @@
     .t-baseball { background: linear-gradient(135deg,#7c2d12,#ea580c); }
     .t-daifugou { background: linear-gradient(135deg,#052e16,#059669); }
     .t-keiba { background: linear-gradient(135deg,#713f12,#ca8a04); }
+    .tile-img { width: 84px; height: 84px; border-radius: 22px; margin: 0 auto 14px; display: block; box-shadow: 0 10px 15px -3px rgba(0,0,0,.4); }
     .badge {
       display: inline-block; background-color: #1e3a8a; color: #93c5fd;
       padding: 5px 12px; border-radius: 9999px; font-size: 12px; font-weight: 600; margin-bottom: 10px;
@@ -107,15 +108,26 @@
     </div>
   </section>
 
+  <section class="card" id="umpire">
+    <img class="tile-img" src="data:image/jpeg;base64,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" alt="Baseball Umpire Quiz">
+    <h2 data-i18n="um_name">野球審判クイズ</h2>
+    <p data-i18n="um_desc">「セーフ？アウト？」その判定、自信ありますか。審判の判定クイズ全400問、1問ごとに詳しい解説付き。現役審判にも野球ファンにも刺さる、濃い一本。8言語対応。</p>
+    <div class="btn-group">
+      <a class="btn btn-ios store" data-store="ios" href="https://apps.apple.com/app/id6781081391" data-i18n="btn_ios">App Store でダウンロード</a>
+      <a class="btn btn-android store" data-store="android" href="https://play.google.com/store/apps/details?id=com.millegrains.baseballumpirequiz" data-i18n="btn_android">Google Play でダウンロード</a>
+    </div>
+  </section>
+
   <section class="card" id="daifugou">
     <div class="tile t-daifugou">🃏</div>
     <span class="badge event" data-i18n="badge_weekend">週末イベント開催中</span>
     <h2 data-i18n="df_name">おひとり様専用 大富豪</h2>
     <p data-i18n="df_desc">一人で遊べるCPU対戦の大富豪（大貧民）。革命も縛りもルール設定自由。年末年始トーナメントも開催。</p>
     <div class="btn-group">
+      <a class="btn btn-ios store" data-store="ios" href="https://apps.apple.com/app/id6804592068" data-i18n="btn_ios">App Store でダウンロード</a>
       <a class="btn btn-android store" data-store="android" href="https://play.google.com/store/apps/details?id=com.millegrains.daifugou" data-i18n="btn_android">Google Play でダウンロード</a>
     </div>
-    <div class="note" data-i18n="note_ios">※ iOS版は準備中です</div>
+    <div class="note" data-i18n="df_note">※Android版は大富豪のみです。3ゲーム入りはiPhone版です</div>
   </section>
 
   <section class="card" id="keiba">
@@ -154,8 +166,11 @@
         mj_demo: '🀄 Webで「何切る」を1問体験',
         bb_name: '懐かしの野球ボードゲーム',
         bb_desc: '野球盤をスマホで再現。ホームラン競争やランキング対戦で盛り上がろう。4言語対応。',
+        um_name: '野球審判クイズ',
+        um_desc: '「セーフ？アウト？」その判定、自信ありますか。審判の判定クイズ全400問、1問ごとに詳しい解説付き。現役審判にも野球ファンにも刺さる、濃い一本。8言語対応。',
         df_name: 'おひとり様専用 大富豪',
         df_desc: '一人で遊べるCPU対戦の大富豪（大貧民）。革命も縛りもルール設定自由。年末年始トーナメントも開催。',
+        df_note: '※Android版は大富豪のみです。3ゲーム入りはiPhone版です',
         kb_name: 'ホースレースゲーム：昭和ゲームセンター',
         kb_desc: 'ゲーセンのメダルゲームみたいな競馬ゲーム。大当たり番付で一攫千金を狙おう。',
         yt_name: 'YouTube「Millegrains Games」',
@@ -176,8 +191,11 @@
         mj_demo: '🀄 Try a "What to discard?" question in your browser',
         bb_name: 'Retro Baseball Board Game',
         bb_desc: 'The classic tabletop baseball board game on your phone. Home run contests and ranking battles. In 4 languages.',
+        um_name: 'Baseball Umpire Quiz',
+        um_desc: 'Safe or out - would you make the right call? 400 umpire judgment questions, each with a detailed explanation. A deep cut for umpires and serious baseball fans. In 8 languages.',
         df_name: 'Daifugou (Solo)',
         df_desc: 'The classic Japanese card game against the CPU. Revolutions, bindings and custom rules. New Year tournament too.',
+        df_note: 'Note: The Android version is Daifugou only. The 3-game collection is on iPhone.',
         kb_name: 'Horse Racing: Retro Arcade',
         kb_desc: 'A horse racing game like the medal games in retro arcades. Climb the jackpot rankings!',
         yt_name: 'YouTube "Millegrains Games"',
@@ -198,8 +216,11 @@
         mj_demo: '🀄 Prueba una pregunta «¿Qué descartar?» en tu navegador',
         bb_name: 'Béisbol de mesa retro',
         bb_desc: 'El clásico juego de béisbol de mesa en tu teléfono. Concursos de jonrones y clasificaciones. En 4 idiomas.',
+        um_name: 'Quiz del árbitro de béisbol',
+        um_desc: '¿Safe o out? ¿Acertarías esa decisión? 400 preguntas de arbitraje, cada una con su explicación detallada. Para árbitros y aficionados exigentes. En 8 idiomas.',
         df_name: 'Daifugou (en solitario)',
         df_desc: 'El clásico juego de cartas japonés contra la CPU. Revoluciones y reglas personalizables. (App en japonés e inglés)',
+        df_note: 'Nota: La versión Android es solo Daifugou. La colección de 3 juegos está en iPhone.',
         kb_name: 'Carreras de caballos retro',
         kb_desc: 'Un juego de carreras de caballos como los de los salones recreativos retro. ¡Sube en la clasificación de premios! (App en japonés)',
         yt_name: 'YouTube "Millegrains Games"',
@@ -220,8 +241,11 @@
         mj_demo: '🀄 在網頁上體驗一題「何切」',
         bb_name: '懷舊棒球棋盤遊戲',
         bb_desc: '把棒球盤搬到手機上。全壘打大賽與排行榜對戰，支援 4 種語言。',
+        um_name: '棒球裁判測驗',
+        um_desc: 'Safe 還是 Out，你判得對嗎？全 400 題裁判判定測驗，每題附詳細解說。給現役裁判與資深球迷的深度之作，支援 8 種語言。',
         df_name: '大富豪（單人版）',
         df_desc: '一個人與 CPU 對戰的大富豪。革命、綁牌、規則自由設定，還有跨年錦標賽。（App 為日文・英文）',
+        df_note: '※Android 版僅有大富豪，3 款遊戲合集為 iPhone 版。',
         kb_name: '賽馬遊戲：復古遊戲中心',
         kb_desc: '像遊戲中心代幣機的賽馬遊戲。挑戰大獎排行榜，一獲千金！（App 為日文）',
         yt_name: 'YouTube「Millegrains Games」',
