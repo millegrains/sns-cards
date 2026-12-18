@@ -271,7 +271,7 @@
    },
    "failures": {
     "evening": {
-     "threads": 2
+     "threads": 3
     },
     "morning": {}
    },
