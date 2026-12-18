@@ -24,110 +24,116 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;500;700;800&family=Zen+Maru+Gothic:wght@500;700;900&display=swap" rel="stylesheet">
-<style>:root{--font-head:'Zen Maru Gothic','Hiragino Maru Gothic ProN','Hiragino Sans','Noto Sans JP',sans-serif;--font-body:'M PLUS Rounded 1c','Hiragino Maru Gothic ProN','Hiragino Sans','Noto Sans JP',sans-serif;}
+<style>
 :root{
---bg:#f2f8ea;
---ink:#20331b;
---muted:#5f7355;
---link:#1d7334;
---surface:#ffffff;
---card-border:#c4dfae;
---accent:#258c41;
---accent-2:#c0261b;
---focus:#ffcf3f;
---hero-grad:linear-gradient(150deg,#3fae4e 0%,#258c41 55%,#1d7334 100%);
---hero-ink:#ffffff;
---hero-sub:#e4f5da;
---panel:#e2f1d3;
---radius:20px;
---shadow:0 4px 14px rgba(29,115,52,.14);
---shadow-hover:0 12px 26px rgba(29,115,52,.24);
---btn1-a:#e0341f;
---btn1-b:#b92116;
---btn1-ink:#ffffff;
---btn1-shadow:rgba(185,33,22,.35);
---btn2-a:#35c26e;
---btn2-b:#1f9d4d;
---btn2-shadow:rgba(31,157,77,.35);
-}
-.hero::after{content:"";position:absolute;right:-34px;top:-34px;width:140px;height:140px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#ffffff,#fdf3d0);opacity:.5}
-.hero>*{position:relative}
+--font-head:'Zen Maru Gothic','Hiragino Maru Gothic ProN','Hiragino Sans','Noto Sans JP',sans-serif;
+--font-body:'M PLUS Rounded 1c','Hiragino Maru Gothic ProN','Hiragino Sans','Noto Sans JP',sans-serif;
+--bg:#eafaf0;--ink:#173d22;--muted:#4c6b55;--link:#0b6b34;
+--accent:#0e8a3e;--accent-2:#d92323;--focus:#d92323;
+--hero-grad:linear-gradient(150deg,#22b45e 0%,#0e8a3e 55%,#075e2a 100%);
+--hero-ink:#ffffff;--hero-sub:#eafff1;--panel:#dff5e6;
+--radius:20px;--shadow:0 6px 18px rgba(7,94,42,.18);--shadow-hover:0 14px 30px rgba(7,94,42,.28);
+--btn1-a:#ffd23f;--btn1-b:#f59e0b;--btn1-ink:#3a2703;--btn1-shadow:rgba(245,158,11,.4);
+--btn2-a:#e63946;--btn2-b:#b3121f;--btn2-shadow:rgba(217,35,35,.4)}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
-body{font-family:var(--font-body);margin:0;background:var(--bg);color:var(--ink);line-height:1.75;font-size:16px}
-main{max-width:760px;margin:0 auto;padding:0 16px 56px}
+body{font-family:var(--font-body);margin:0;color:var(--ink);line-height:1.8;font-size:16px;
+background:radial-gradient(90% 26% at 50% 0%,rgba(255,224,102,.5) 0%,rgba(255,224,102,0) 70%),linear-gradient(180deg,#d9f7e4 0%,var(--bg) 320px)}
+main{max-width:780px;margin:0 auto;padding:0 16px 64px}
 a{color:var(--link)}
-a:focus-visible,.btn:focus-visible{outline:3px solid var(--focus);outline-offset:2px;border-radius:6px}
-.hero{position:relative;overflow:hidden;margin:0 -16px;padding:34px 24px 30px;background:var(--hero-grad);color:var(--hero-ink);border-radius:0 0 28px 28px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
-.hero h1{font-family:var(--font-head);font-weight:900;font-size:clamp(24px,6vw,34px);line-height:1.4;margin:10px 0 12px;letter-spacing:.02em}
+a:focus-visible{outline:3px solid var(--focus);outline-offset:2px;border-radius:6px}
+.hero{position:relative;overflow:hidden;margin:0 -16px;padding:26px 24px 28px;background:var(--hero-grad);color:var(--hero-ink);border-radius:0 0 32px 32px;box-shadow:0 16px 38px rgba(7,94,42,.4),inset 0 0 0 2px rgba(255,210,63,.85)}
+.hero h1{font-family:var(--font-head);font-weight:900;font-size:clamp(23px,5.6vw,33px);line-height:1.5;margin:12px 0}
 .hero p{margin:8px 0;color:var(--hero-sub)}
-.lang-switch{font-size:13px;color:var(--hero-sub);margin:0}
-.lang-switch a{color:var(--hero-ink);font-weight:700}
-h2{font-family:var(--font-head);font-weight:700;font-size:21px;margin:34px 0 10px;padding-left:12px;border-left:5px solid var(--accent);line-height:1.5}
+.app-icon{float:right;width:88px;height:88px;border-radius:20px;margin:2px 0 10px 14px;box-shadow:0 10px 22px rgba(0,0,0,.35),0 0 0 3px #ffd23f;background:#fff;position:relative;z-index:2}
+.hero-shot-sm{float:right;clear:right;width:96px;height:auto;border-radius:15px;border:3px solid rgba(12,12,18,.88);box-shadow:0 10px 22px rgba(0,0,0,.35);margin:10px 0 8px 12px;position:relative;z-index:2}
+.hero-visual{margin:16px 0 2px;text-align:center;position:relative;z-index:2;clear:both}
+.hero-fg{display:block;width:100%;height:auto;border-radius:18px;border:3px solid #ffd23f;box-shadow:0 20px 40px rgba(0,0,0,.35)}
+.hero-banner-sm{display:block;width:min(340px,86%);height:auto;border-radius:12px;margin:16px auto 2px}
+.lang-switch{font-size:13px;color:var(--hero-sub);margin:0;position:relative;z-index:2}
+.lang-switch a{color:var(--hero-ink);font-weight:800}
+h1{font-family:var(--font-head);font-weight:900;font-size:clamp(24px,6vw,32px);line-height:1.5;text-align:center;color:#075e2a;margin:30px 0 12px;padding-bottom:12px;border-bottom:4px solid #ffd23f}
+h2{font-family:var(--font-head);font-weight:900;font-size:22px;margin:38px 0 12px;padding:2px 0 2px 14px;border-left:7px solid var(--accent-2);line-height:1.5;color:#075e2a}
+h3{font-family:var(--font-head);font-weight:900;font-size:19px;margin:26px 0 8px;color:#0b6b34}
+.note{color:var(--muted);font-size:13px}
 .theme-grid{list-style:none;padding:0;margin:18px 0 6px;display:grid;grid-template-columns:1fr;gap:12px}
 @media(min-width:640px){.theme-grid{grid-template-columns:1fr 1fr}}
-.theme-card{display:flex;align-items:center;gap:14px;background:var(--surface);border:1px solid var(--card-border);border-radius:var(--radius);padding:16px 18px;text-decoration:none;color:var(--ink);box-shadow:var(--shadow);transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease;position:relative}
-.theme-card::after{content:"›";position:absolute;right:16px;top:50%;transform:translateY(-50%);font-size:24px;font-weight:700;color:var(--accent);opacity:.65}
-.theme-card:hover,.theme-card:active{transform:translateY(-3px);border-color:var(--accent);box-shadow:var(--shadow-hover)}
-.theme-card .thumb{flex:0 0 auto;width:44px;height:auto;border-radius:7px;box-shadow:0 3px 6px rgba(0,0,0,.3)}
-.theme-card .tname{display:block;font-family:var(--font-head);font-weight:700;font-size:17px;line-height:1.5;padding-right:18px}
-.theme-card .tmeta{display:block;font-size:13px;color:var(--muted);padding-right:18px}
-.note{color:var(--muted);font-size:13px}
-.cta-card{background:var(--surface);border:1px solid var(--card-border);border-radius:22px;padding:24px 20px;margin:30px 0 8px;box-shadow:var(--shadow);text-align:center;position:relative;overflow:hidden}
-.cta-card::before{content:"";position:absolute;inset:0 0 auto 0;height:6px;background:linear-gradient(90deg,var(--accent),var(--accent-2))}
-.cta-card h3{font-family:var(--font-head);font-weight:900;font-size:20px;margin:6px 0 8px}
-.cta-card p{margin:6px 0 14px;color:var(--muted);font-size:15px}
-.btn{display:block;text-align:center;padding:16px 14px;border-radius:14px;text-decoration:none;font-weight:800;font-size:16px;margin:10px 0;min-height:52px;transition:transform .15s ease,box-shadow .15s ease,filter .15s ease}
-.btn:hover,.btn:active{transform:translateY(-2px);filter:brightness(1.06)}
-.btn-ios{background:linear-gradient(135deg,var(--btn1-a),var(--btn1-b));color:var(--btn1-ink);box-shadow:0 8px 20px var(--btn1-shadow)}
-.btn-android{background:linear-gradient(135deg,var(--btn2-a),var(--btn2-b));color:#fff;box-shadow:0 8px 20px var(--btn2-shadow)}
+.theme-card{display:flex;align-items:center;gap:14px;background:#fff;border:2px solid #bfe8cd;border-radius:var(--radius);padding:17px 18px;text-decoration:none;color:var(--ink);box-shadow:var(--shadow);transition:transform.18s ease,box-shadow.18s ease;position:relative}
+.theme-card::after{content:"›";position:absolute;right:16px;top:50%;transform:translateY(-50%);font-size:24px;font-weight:800;color:var(--accent-2)}
+.theme-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-hover)}
+.thumb{flex:0 0 auto;width:44px;height:auto;border-radius:7px}
+.tname{display:block;font-family:var(--font-head);font-weight:900;font-size:17px;line-height:1.5;padding-right:18px}
+.tmeta{display:block;font-size:13px;color:var(--muted);padding-right:18px}
+.flyer-panels{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0 6px}
+.flyer-panels img{display:block;width:100%;height:auto;border-radius:16px;box-shadow:var(--shadow)}
+@media(max-width:560px){.flyer-panels{grid-template-columns:1fr}.flyer-panels img{max-width:320px;margin:0 auto}}
+.q{background:#fff;border:2px solid #bfe8cd;border-radius:var(--radius);padding:24px 22px 18px;margin:20px 0;box-shadow:var(--shadow)}
+.q h3{color:#075e2a;margin-top:2px}
+.q p{margin:8px 0}.q .note{color:var(--muted)}
+ol.choices{padding-left:1.5em;margin:10px 0}
+ol.choices li{margin:7px 0;padding:7px 12px;background:var(--panel);border-radius:10px;list-style-position:inside}
+details{margin-top:14px;background:var(--panel);border-radius:12px;padding:14px 16px}
+details p{margin:8px 0}summary{cursor:pointer;font-weight:800;color:#0b6b34}
+.cta-card{background:linear-gradient(165deg,#0e8a3e 0%,#06401f 88%);border:2px solid #ffd23f;border-radius:26px;padding:30px 22px 26px;margin:38px 0 10px;box-shadow:var(--shadow-hover);text-align:center;position:relative;overflow:hidden}
+.cta-card::before{content:"";position:absolute;inset:0 0 auto 0;height:8px;background:linear-gradient(90deg,var(--accent-2),#ffd23f,var(--accent-2))}
+.cta-card h3{font-size:22px;margin:8px 0 10px;color:#fff}
+.cta-card p{margin:6px 0 16px;color:#eafff1;font-size:15px;text-align:left}
+.cta-card .note{color:#ffe066;font-weight:800;font-size:14px;text-align:center}
+.cta-card .note a{color:#ffe066}
+.cta-media{display:flex;justify-content:center;align-items:flex-end;gap:18px;margin:14px 0 18px}
+.cta-icon{width:78px;height:78px;border-radius:18px;box-shadow:0 8px 18px rgba(0,0,0,.4),0 0 0 3px #ffd23f;background:#fff}
+.cta-shot{height:205px;width:auto;max-width:52%;object-fit:cover;object-position:top center;border-radius:16px;box-shadow:0 14px 28px rgba(0,0,0,.45);background:#fff}
+.btn{display:block;text-align:center;padding:17px 14px;border-radius:15px;text-decoration:none;font-weight:800;font-size:16.5px;margin:11px 0;min-height:54px;transition:transform.15s ease,filter.15s ease}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.06)}
+.btn-ios{background:linear-gradient(135deg,var(--btn1-a),var(--btn1-b));color:var(--btn1-ink);box-shadow:0 10px 24px var(--btn1-shadow)}
+.btn-android{background:linear-gradient(135deg,var(--btn2-a),var(--btn2-b));color:#fff;box-shadow:0 10px 24px var(--btn2-shadow)}
 .demo-link{display:inline-block;margin-top:4px;font-weight:700}
-@media(prefers-reduced-motion:reduce){.theme-card,.btn{transition:none}.theme-card:hover,.btn:hover{transform:none}}
-
-.q{background:var(--surface);border:1px solid var(--card-border);border-radius:var(--radius);padding:20px;margin:16px 0;box-shadow:var(--shadow)}
-.q h3{font-family:var(--font-head);font-weight:700;font-size:18px;line-height:1.55;margin:2px 0 10px}
-.q p{margin:8px 0}
-h3{font-family:var(--font-head)}
-ol.choices{padding-left:1.5em;margin:8px 0}
-ol.choices li{margin:5px 0}
-details{margin-top:12px;background:var(--panel);border-radius:10px;padding:12px 14px}
-details p{margin:8px 0}
-summary{cursor:pointer;font-weight:700;color:var(--accent)}
-main ul:not(.theme-grid){padding-left:1.35em}
-main ul:not(.theme-grid)>li{margin:6px 0}
-main ul:not(.theme-grid)>li::marker{color:var(--accent);font-weight:700}
+.flyer-dl{margin:10px 0 2px;font-size:14.5px}
+.flyer-dl a{font-weight:800;color:#ffe066}
+main ul{padding-left:1.35em}main ul>li{margin:6px 0}
 table{border-collapse:collapse;width:100%;margin:14px 0;font-size:14.5px}
-th,td{border:1px solid var(--card-border);padding:9px 10px;text-align:left;vertical-align:top}
-th{background:var(--panel);font-family:var(--font-head);font-weight:700}
-.hero .note{color:var(--hero-sub)}
-.dora-line{display:flex;align-items:center;gap:8px;font-weight:700;margin:8px 0}
-.hand{display:flex;flex-wrap:nowrap;justify-content:center;gap:2px;background:radial-gradient(120% 90% at 50% 0%,#2c8a4e 0%,#1f7a41 60%,#176335 100%);border-radius:12px;padding:12px 8px;margin:10px 0 6px}
-.tile{width:13.4%;max-width:48px;line-height:0}
-.tile img{width:100%;height:auto;display:block;border-radius:5px;box-shadow:0 2px 3px rgba(0,0,0,.35)}
-.tile.small{width:30px;max-width:30px}
-.hand-text{font-size:13px;color:var(--muted);margin:4px 0 10px}
+th,td{border:1px solid #bfe8cd;padding:9px 10px;text-align:left;vertical-align:top;background:#fff}
+th{background:var(--panel);font-family:var(--font-head);font-weight:900}
+@media(max-width:480px){.cta-shot{height:170px}.hero-shot-sm{width:80px}}
+@media(prefers-reduced-motion:reduce){.theme-card,.btn{transition:none}.theme-card:hover,.btn:hover{transform:none}}
+.mg-lang-banner{margin:0 -16px;padding:9px 46px 9px 14px;background:var(--hero-grad);color:var(--hero-ink);font-size:13.5px;line-height:1.5;text-align:center;position:relative}
+.mg-lang-banner a{color:inherit;font-weight:800;text-decoration:underline;text-underline-offset:3px}
+.mg-lang-banner button{position:absolute;right:10px;top:50%;transform:translateY(-50%);width:30px;height:30px;padding:0;border:0;border-radius:50%;background:rgba(255,255,255,.25);color:inherit;font-size:16px;line-height:1;cursor:pointer}
 
-.hero .app-icon{float:right;width:82px;height:82px;border-radius:19px;margin:2px 0 10px 14px;box-shadow:0 6px 16px rgba(0,0,0,.35);background:#fff;position:relative;z-index:2}
-.cta-media{display:flex;justify-content:center;align-items:flex-end;gap:16px;margin:12px 0 16px}
-.cta-media .cta-icon{width:72px;height:72px;border-radius:16px;box-shadow:0 4px 10px rgba(0,0,0,.25);background:#fff}
-.cta-media .cta-shot{height:180px;width:auto;max-width:48%;object-fit:cover;object-position:top center;border-radius:12px;box-shadow:0 6px 14px rgba(0,0,0,.28);background:#fff}
-@media(max-width:480px){.hero .app-icon{width:68px;height:68px;border-radius:15px}.cta-media .cta-shot{height:150px}}
+:root{
+--qr-grad-1:#0e8a3e;
+--qr-grad-2:#06401f;
+--qr-border:rgba(255,210,63,.7);
+--qr-ink:#ffffff;
+--qr-lead:#eafff1;
+--qr-caption:#075e2a;
+}
+/* ============================================================
+   標準QRブロック (v4 standard QR block)
+   正本: ソムリエv4（チラシ版）で片吉さんが承認した形 (2026-12-18)
+   色は CSS変数で系統ごとに差し替え可能。未指定ならソムリエ値が既定。
+   使い方の詳細は同フォルダの README.md を参照。
+   ============================================================ */
 
-.hero-visual{margin:20px 0 2px;text-align:center}
-.hero-visual .hero-phone{display:block;margin:0 auto;width:min(218px,60vw);height:auto;border-radius:26px;border:5px solid rgba(12,12,18,.9);box-shadow:0 18px 36px rgba(0,0,0,.4);background:#111}
-.hero-visual .hero-banner{display:block;width:100%;height:auto;border-radius:16px;box-shadow:0 14px 30px rgba(0,0,0,.35)}
-.hero-shot-sm{float:right;clear:right;width:92px;height:auto;border-radius:15px;border:3px solid rgba(12,12,18,.88);box-shadow:0 8px 18px rgba(0,0,0,.35);margin:10px 0 8px 12px;position:relative;z-index:2}
-.hero-banner-sm{display:block;width:min(340px,86%);height:auto;border-radius:12px;box-shadow:0 10px 22px rgba(0,0,0,.32);margin:16px auto 2px}
-@media(max-width:480px){.hero-shot-sm{width:78px;border-radius:12px}}
+.qr-section{background:linear-gradient(165deg,var(--qr-grad-1) 0%,var(--qr-grad-2) 85%);border:1px solid var(--qr-border);border-radius:26px;padding:28px 22px 24px;margin:22px 0 10px;box-shadow:var(--shadow,0 10px 26px rgba(0,0,0,.5));text-align:center}
+.qr-section h2{border-left:none;padding-left:0;margin:0 0 8px;font-size:21px;color:var(--qr-ink);text-align:center}
+.qr-section .qr-lead{margin:4px 0 16px;color:var(--qr-lead);font-size:14.5px}
+.qr-grid{display:flex;justify-content:center;gap:16px;flex-wrap:wrap;margin:6px 0 14px}
+.qr-item{margin:0;background:#fff;border-radius:16px;padding:14px 14px 10px;box-shadow:0 12px 26px rgba(0,0,0,.5)}
+.qr-item img{display:block;width:132px;height:132px}
+.qr-item figcaption{margin-top:8px;font-size:13.5px;font-weight:700;color:var(--qr-caption);font-family:var(--font-head,sans-serif)}
+@media(max-width:480px){.qr-item img{width:118px;height:118px}}
 
-.mg-lang-banner{margin:0 -16px;padding:9px 46px 9px 14px;background:var(--hero-grad);color:var(--hero-ink);font-size:13.5px;line-height:1.5;text-align:center;position:relative;box-shadow:0 4px 14px rgba(0,0,0,.18)}
-.mg-lang-banner a{color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:3px}
-.mg-lang-banner button{position:absolute;right:10px;top:50%;transform:translateY(-50%);width:30px;height:30px;padding:0;border:0;border-radius:50%;background:rgba(255,255,255,.2);color:inherit;font-size:16px;line-height:1;cursor:pointer}
+.hero-ai-note{margin:8px 2px 0;font-size:12px;color:var(--hero-sub);text-align:right;position:relative;z-index:2}
+.flyer-visual{margin:18px 0 2px}
+.flyer-visual img{display:block;width:100%;height:auto;border-radius:16px;border:3px solid #ffd23f;box-shadow:0 20px 40px rgba(7,94,42,.35)}
+.flyer-visual figcaption{margin-top:6px;font-size:12px;color:var(--muted);text-align:right}
 </style>
 </head>
 <body>
 <main><div class="hero"><img class="app-icon" src="../assets/icon.jpg" alt=""><img class="hero-shot-sm" src="../assets/hero-shot-sm.jpg" alt=""><p class="note lang-switch">日本語 | <a href="../en/how-to-play/">English</a> | <a href="../es/how-to-play/">Español</a> | <a href="../zh/how-to-play/">繁體中文</a></p></div>
 <h1>野球ボードゲームの遊び方・基本ルール</h1>
+<figure class="flyer-visual"><img src="../assets/hero-ja.jpg" alt="観客席のある野球盤を囲んで家族で対戦する様子。テーブルの脇にはラムネとお菓子（AI生成の実写風画像）"><figcaption>※ヒーロー画像はAI生成です</figcaption></figure>
 <p>「懐かしの野球ボードゲーム」は、盤の上でボールを転がし、止まったポケットで打球の結果が決まる、あの野球盤をスマホで再現したアプリです。ここでは基本的な遊び方とルールを紹介します。</p>
 <h2>試合の流れ</h2>
 <ul>
@@ -150,12 +156,27 @@ th{background:var(--panel);font-family:var(--font-head);font-weight:700}
 </ul>
 <h2>消える魔球</h2>
 <p>「消える魔球」は、投球中にボールが消えて再出現する仕掛けです。見えなくなる分、タイミングを合わせるのが難しくなります。</p>
+<h2>アプリで遊ぶ</h2>
+<section class="flyer-panels" aria-label="アプリの特徴">
+<img src="../assets/flyer-panel-1.jpg" alt="本格物理の打球感。指ではじいて打つ、リアルな打球感">
+<img src="../assets/flyer-panel-2.jpg" alt="伝説の「消える魔球」。投球中にボールが消える、タイミング勝負に挑め">
+<img src="../assets/flyer-panel-3.jpg" alt="3つの球場で対戦。ホームラン競争やランキング対戦も">
+</section>
 <section class="cta-card">
 <h3>アプリで遊ぶ（無料）</h3><div class="cta-media"><img class="cta-icon" src="../assets/icon.jpg" alt=""><img class="cta-shot" src="../assets/shot1.jpg" alt=""></div>
 <p>「懐かしの野球ボードゲーム」は、野球盤をスマホで再現したアプリです。ホームラン競争やランキング対戦も楽しめます。日本語・英語・スペイン語・繁体字中国語の4言語対応。</p>
 <a class="btn btn-ios" href="https://apps.apple.com/jp/app/id6817693289?pt=129007059&ct=seo_baseball-board_how-to-play&mt=8">App Store でダウンロード</a>
 <a class="btn btn-android" href="https://play.google.com/store/apps/details?id=com.millegrains.baseballboard&referrer=utm_source%3Dgoogle%26utm_medium%3Dorganic%26utm_campaign%3Dseo_baseball-board_how-to-play">Google Play でダウンロード</a>
 <p class="note"><a href="https://millegrains.github.io/sns-cards/games.html#baseball">アプリ紹介ページはこちら</a></p>
+</section>
+<section class="qr-section">
+<h2>QRコードでダウンロード</h2>
+<p class="qr-lead">PCでご覧の方は、スマホでQRコードを読み取るとストアへ移動できます。</p>
+<div class="qr-grid">
+<figure class="qr-item"><img src="../assets/qr-ios.png" alt="iOS用QRコード"><figcaption>iOS用QRコード</figcaption></figure>
+<figure class="qr-item"><img src="../assets/qr-android.png" alt="Android用QRコード"><figcaption>Android用QRコード</figcaption></figure>
+</div>
+<p class="flyer-dl"><a href="../assets/baseball-board-flyer.pdf" download>印刷して配れるチラシ（A4・PDF）はこちら</a></p>
 </section>
 <p class="note"><a href="../">トップページへ戻る</a></p>
 </main>
