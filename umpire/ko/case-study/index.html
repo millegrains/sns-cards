@@ -126,6 +126,39 @@ th{background:var(--panel);font-family:var(--font-head);font-weight:700}
 .mg-lang-banner{margin:0 -16px;padding:9px 46px 9px 14px;background:var(--hero-grad);color:var(--hero-ink);font-size:13.5px;line-height:1.5;text-align:center;position:relative;box-shadow:0 4px 14px rgba(0,0,0,.18)}
 .mg-lang-banner a{color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:3px}
 .mg-lang-banner button{position:absolute;right:10px;top:50%;transform:translateY(-50%);width:30px;height:30px;padding:0;border:0;border-radius:50%;background:rgba(255,255,255,.2);color:inherit;font-size:16px;line-height:1;cursor:pointer}
+
+.flyer-panels{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0 6px}
+.flyer-panels img{display:block;width:100%;height:auto;border-radius:16px;box-shadow:var(--shadow)}
+@media(max-width:560px){.flyer-panels{grid-template-columns:1fr}.flyer-panels img{max-width:320px;margin:0 auto}}
+.hero{box-shadow:0 16px 38px rgba(0,0,0,.45),inset 0 0 0 2px rgba(58,227,116,.65)}
+.hero-fg{border:3px solid rgba(58,227,116,.8)}
+.app-icon{box-shadow:0 10px 22px rgba(0,0,0,.4),0 0 0 3px rgba(58,227,116,.8)}
+.flyer-dl{margin:10px 0 2px;font-size:14.5px}
+.flyer-dl a{font-weight:800;color:#7dffb0}
+
+:root{
+--qr-grad-1:#0b4d2a;
+--qr-grad-2:#02240f;
+--qr-border:rgba(110,227,165,.55);
+--qr-ink:#ffffff;
+--qr-lead:#cdeeda;
+--qr-caption:#06351a;
+}
+/* ============================================================
+   標準QRブロック (v4 standard QR block)
+   正本: ソムリエv4（チラシ版）で片吉さんが承認した形 (2026-12-18)
+   色は CSS変数で系統ごとに差し替え可能。未指定ならソムリエ値が既定。
+   使い方の詳細は同フォルダの README.md を参照。
+   ============================================================ */
+
+.qr-section{background:linear-gradient(165deg,var(--qr-grad-1) 0%,var(--qr-grad-2) 85%);border:1px solid var(--qr-border);border-radius:26px;padding:28px 22px 24px;margin:22px 0 10px;box-shadow:var(--shadow,0 10px 26px rgba(0,0,0,.5));text-align:center}
+.qr-section h2{border-left:none;padding-left:0;margin:0 0 8px;font-size:21px;color:var(--qr-ink);text-align:center}
+.qr-section .qr-lead{margin:4px 0 16px;color:var(--qr-lead);font-size:14.5px}
+.qr-grid{display:flex;justify-content:center;gap:16px;flex-wrap:wrap;margin:6px 0 14px}
+.qr-item{margin:0;background:#fff;border-radius:16px;padding:14px 14px 10px;box-shadow:0 12px 26px rgba(0,0,0,.5)}
+.qr-item img{display:block;width:132px;height:132px}
+.qr-item figcaption{margin-top:8px;font-size:13.5px;font-weight:700;color:var(--qr-caption);font-family:var(--font-head,sans-serif)}
+@media(max-width:480px){.qr-item img{width:118px;height:118px}}
 </style>
 </head>
 <body>
@@ -207,12 +240,27 @@ th{background:var(--panel);font-family:var(--font-head);font-weight:700}
 <p>인필드플라이가 선언되어도 공이 파울이 되면 「인필드플라이 이프 페어(페어일 때만 인필드플라이)」가 적용되어 그냥 파울볼이 됩니다.</p>
 <p class="note">다른 문제, 전 스테이지, 단위 판정은 앱에서 (전 400문제, 무료).</p>
 </details>
-</section><section class="cta-card">
+</section><h2>앱으로 배우기</h2>
+<section class="flyer-panels" aria-label="앱 특징">
+<img src="../../assets/flyer-panel-1.jpg" alt="실전 케이스에 도전. 페어인가 파울인가, 판정은 어느 쪽?">
+<img src="../../assets/flyer-panel-2.jpg" alt="해설로 확실히 납득. 정답인 이유와 심판의 원포인트">
+<img src="../../assets/flyer-panel-3.jpg" alt="전 400문제·8스테이지. 단위 판정으로 실력 체크, 1회 10문제로 가볍게">
+</section>
+<section class="cta-card">
 <h3>앱에서 무료로 계속하기</h3><div class="cta-media"><img class="cta-icon" src="../../assets/icon.jpg" alt=""><img class="cta-shot" src="../../assets/shot1.jpg" alt=""></div>
-<p>전 400문제와 실전 사례, 동작 해설, 단위 판정은 앱에서. 한 번에 10문제, 자투리 시간에 가볍게 배울 수 있습니다.</p>
+<p>전 400문제와 실전 사례, 단위 판정은 앱에서. 한 번에 10문제, 자투리 시간에 가볍게 배울 수 있습니다.</p>
 <a class="btn btn-ios" href="https://apps.apple.com/jp/app/id6781081391?pt=129007059&ct=seo_umpire_case-study_ko&mt=8">App Store에서 다운로드</a>
 <a class="btn btn-android" href="https://play.google.com/store/apps/details?id=com.millegrains.baseballumpirequiz&referrer=utm_source%3Dgoogle%26utm_medium%3Dorganic%26utm_campaign%3Dseo_umpire_case-study_ko">Google Play에서 다운로드</a>
 <p class="note"><a href="https://millegrains.github.io/sns-cards/games.html">앱 소개 페이지는 여기</a></p>
+</section>
+<section class="qr-section">
+<h2>QR 코드로 다운로드</h2>
+<p class="qr-lead">PC로 보고 계신가요? 스마트폰으로 QR 코드를 읽으면 스토어로 이동합니다.</p>
+<div class="qr-grid">
+<figure class="qr-item"><img src="../../assets/qr-ios.png" alt="iOS용 QR 코드"><figcaption>iOS용 QR 코드</figcaption></figure>
+<figure class="qr-item"><img src="../../assets/qr-android.png" alt="Android용 QR 코드"><figcaption>Android용 QR 코드</figcaption></figure>
+</div>
+<p class="flyer-dl"><a href="../../assets/umpire-flyer.pdf" download>인쇄해서 나눠줄 수 있는 전단지(A4·PDF)는 여기</a></p>
 </section><p class="note"><a href="../">주제 목록으로 돌아가기</a></p>
 </main>
 <script id="mg-lang-banner">
