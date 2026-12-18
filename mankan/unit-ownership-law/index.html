@@ -18,99 +18,87 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap" rel="stylesheet">
-<style>:root{--font-head:'Zen Kaku Gothic New','Hiragino Kaku Gothic ProN','Noto Sans JP',sans-serif;--font-body:'Zen Kaku Gothic New','Hiragino Kaku Gothic ProN','Noto Sans JP',sans-serif;}
-:root{
---bg:#f7f4fb;
---ink:#2b2140;
---muted:#72658f;
---link:#521781;
---surface:#ffffff;
---card-border:#e0d4f5;
---accent:#521781;
---accent-2:#b45ae0;
---focus:#8e2cbd;
---hero-grad:linear-gradient(150deg,#3a0d66 0%,#521781 55%,#8e2cbd 100%);
---hero-ink:#ffffff;
---hero-sub:#e3d3f7;
---panel:#efe8fa;
---radius:16px;
---shadow:0 3px 10px rgba(82,23,129,.10);
---shadow-hover:0 10px 24px rgba(82,23,129,.18);
---btn1-a:#8e2cbd;
---btn1-b:#3a0d66;
---btn1-ink:#ffffff;
---btn1-shadow:rgba(58,13,102,.35);
---btn2-a:#2e9e5b;
---btn2-b:#1d7a41;
---btn2-shadow:rgba(29,122,65,.3);
-}
+<style>
+:root{--font-head:'Zen Maru Gothic','Hiragino Sans','Noto Sans JP',sans-serif;
+--font-body:'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP',sans-serif;
+--bg:#ecf7f4;--ink:#123a35;--muted:#47665f;--link:#0d5c53;
+--accent:#f59e0b;--accent-2:#0d5c53;--focus:#f59e0b;
+--hero-grad:linear-gradient(150deg,#0d5c53 0%,#04231f 100%);
+--hero-ink:#fff;--hero-sub:#e8eef5;--panel:#ecf7f4;--radius:20px;
+--shadow:0 6px 18px rgba(0,0,0,.14);--shadow-hover:0 14px 30px rgba(0,0,0,.22);
+--btn1-a:#f59e0b;--btn1-b:#f59e0b;--btn1-ink:#fff;
+--btn2-a:#0d5c53;--btn2-b:#04231f}
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{font-family:var(--font-body);margin:0;background:var(--bg);color:var(--ink);line-height:1.75;font-size:16px}
-main{max-width:760px;margin:0 auto;padding:0 16px 56px}
+body{font-family:var(--font-body);margin:0;color:var(--ink);line-height:1.8;font-size:16px;background:var(--bg)}
+main{max-width:780px;margin:0 auto;padding:0 16px 64px}
 a{color:var(--link)}
-a:focus-visible,.btn:focus-visible{outline:3px solid var(--focus);outline-offset:2px;border-radius:6px}
-.hero{position:relative;overflow:hidden;margin:0 -16px;padding:34px 24px 30px;background:var(--hero-grad);color:var(--hero-ink);border-radius:0 0 28px 28px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
-.hero h1{font-family:var(--font-head);font-weight:900;font-size:clamp(24px,6vw,34px);line-height:1.4;margin:10px 0 12px;letter-spacing:.02em}
+.hero{position:relative;overflow:hidden;margin:0 -16px;padding:26px 24px 28px;background:var(--hero-grad);color:var(--hero-ink);border-radius:0 0 32px 32px;box-shadow:0 16px 38px rgba(0,0,0,.3),inset 0 0 0 2px #f59e0b}
+.hero h1{font-family:var(--font-head);font-weight:900;font-size:clamp(23px,5.6vw,33px);line-height:1.5;margin:12px 0}
 .hero p{margin:8px 0;color:var(--hero-sub)}
-.lang-switch{font-size:13px;color:var(--hero-sub);margin:0}
-.lang-switch a{color:var(--hero-ink);font-weight:700}
-h2{font-family:var(--font-head);font-weight:700;font-size:21px;margin:34px 0 10px;padding-left:12px;border-left:5px solid var(--accent);line-height:1.5}
+.app-icon{float:right;width:88px;height:88px;border-radius:20px;margin:2px 0 10px 14px;box-shadow:0 10px 22px rgba(0,0,0,.35),0 0 0 3px #f59e0b;background:#fff;position:relative;z-index:2}
+.hero-shot-sm{float:right;clear:right;width:96px;height:auto;border-radius:15px;border:3px solid rgba(12,12,18,.88);margin:10px 0 8px 12px;position:relative;z-index:2}
+.hero-visual{margin:16px 0 2px;text-align:center;position:relative;z-index:2;clear:both}
+.hero-fg{display:block;width:100%;height:auto;border-radius:18px;border:3px solid #f59e0b;box-shadow:0 20px 40px rgba(0,0,0,.35)}
+.hero-banner-sm{display:block;width:min(340px,86%);height:auto;border-radius:12px;margin:16px auto 2px}
+.lang-switch{font-size:13px;color:var(--hero-sub);margin:0;position:relative;z-index:2}
+.lang-switch a{color:var(--hero-ink);font-weight:800}
+h2{font-family:var(--font-head);font-weight:900;font-size:22px;margin:38px 0 12px;padding:2px 0 2px 14px;border-left:7px solid #f59e0b;line-height:1.5;color:#0d5c53}
+h3{font-family:var(--font-head);font-weight:900;font-size:19px;margin:26px 0 8px;color:#0d5c53}
+.note{color:var(--muted);font-size:13px}
 .theme-grid{list-style:none;padding:0;margin:18px 0 6px;display:grid;grid-template-columns:1fr;gap:12px}
 @media(min-width:640px){.theme-grid{grid-template-columns:1fr 1fr}}
-.theme-card{display:flex;align-items:center;gap:14px;background:var(--surface);border:1px solid var(--card-border);border-radius:var(--radius);padding:16px 18px;text-decoration:none;color:var(--ink);box-shadow:var(--shadow);transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease;position:relative}
-.theme-card::after{content:"›";position:absolute;right:16px;top:50%;transform:translateY(-50%);font-size:24px;font-weight:700;color:var(--accent);opacity:.65}
-.theme-card:hover,.theme-card:active{transform:translateY(-3px);border-color:var(--accent);box-shadow:var(--shadow-hover)}
-.theme-card .thumb{flex:0 0 auto;width:44px;height:auto;border-radius:7px;box-shadow:0 3px 6px rgba(0,0,0,.3)}
-.theme-card .tname{display:block;font-family:var(--font-head);font-weight:700;font-size:17px;line-height:1.5;padding-right:18px}
+.theme-card{display:flex;align-items:center;gap:14px;background:#fff;border:2px solid #bfe3da;border-radius:var(--radius);padding:17px 18px;text-decoration:none;color:var(--ink);box-shadow:var(--shadow);position:relative}
+.theme-card::after{content:"›";position:absolute;right:16px;top:50%;transform:translateY(-50%);font-size:24px;font-weight:800;color:#f59e0b}
+.theme-card .thumb{flex:0 0 auto;width:44px;height:auto;border-radius:7px}
+.theme-card .tname{display:block;font-family:var(--font-head);font-weight:900;font-size:17px;line-height:1.5;padding-right:18px}
 .theme-card .tmeta{display:block;font-size:13px;color:var(--muted);padding-right:18px}
-.note{color:var(--muted);font-size:13px}
-.cta-card{background:var(--surface);border:1px solid var(--card-border);border-radius:22px;padding:24px 20px;margin:30px 0 8px;box-shadow:var(--shadow);text-align:center;position:relative;overflow:hidden}
-.cta-card::before{content:"";position:absolute;inset:0 0 auto 0;height:6px;background:linear-gradient(90deg,var(--accent),var(--accent-2))}
-.cta-card h3{font-family:var(--font-head);font-weight:900;font-size:20px;margin:6px 0 8px}
-.cta-card p{margin:6px 0 14px;color:var(--muted);font-size:15px}
-.btn{display:block;text-align:center;padding:16px 14px;border-radius:14px;text-decoration:none;font-weight:800;font-size:16px;margin:10px 0;min-height:52px;transition:transform .15s ease,box-shadow .15s ease,filter .15s ease}
-.btn:hover,.btn:active{transform:translateY(-2px);filter:brightness(1.06)}
-.btn-ios{background:linear-gradient(135deg,var(--btn1-a),var(--btn1-b));color:var(--btn1-ink);box-shadow:0 8px 20px var(--btn1-shadow)}
-.btn-android{background:linear-gradient(135deg,var(--btn2-a),var(--btn2-b));color:#fff;box-shadow:0 8px 20px var(--btn2-shadow)}
-.demo-link{display:inline-block;margin-top:4px;font-weight:700}
-@media(prefers-reduced-motion:reduce){.theme-card,.btn{transition:none}.theme-card:hover,.btn:hover{transform:none}}
-
-.q{background:var(--surface);border:1px solid var(--card-border);border-radius:var(--radius);padding:20px;margin:16px 0;box-shadow:var(--shadow)}
-.q h3{font-family:var(--font-head);font-weight:700;font-size:18px;line-height:1.55;margin:2px 0 10px}
-.q p{margin:8px 0}
-h3{font-family:var(--font-head)}
-ol.choices{padding-left:1.5em;margin:8px 0}
-ol.choices li{margin:5px 0}
-details{margin-top:12px;background:var(--panel);border-radius:10px;padding:12px 14px}
-details p{margin:8px 0}
-summary{cursor:pointer;font-weight:700;color:var(--accent)}
-main ul:not(.theme-grid){padding-left:1.35em}
-main ul:not(.theme-grid)>li{margin:6px 0}
-main ul:not(.theme-grid)>li::marker{color:var(--accent);font-weight:700}
+.flyer-panels{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0 6px}
+.flyer-panels img{display:block;width:100%;height:auto;border-radius:16px;box-shadow:var(--shadow)}
+@media(max-width:560px){.flyer-panels{grid-template-columns:1fr}.flyer-panels img{max-width:320px;margin:0 auto}}
+.q{background:#fff;border:2px solid #bfe3da;border-radius:var(--radius);padding:24px 22px 18px;margin:20px 0;box-shadow:var(--shadow)}
+.q h3{color:#0d5c53;margin-top:2px}
+ol.choices{padding-left:1.5em;margin:10px 0}
+ol.choices li{margin:7px 0;padding:7px 12px;background:var(--panel);border-radius:10px;list-style-position:inside}
+details{margin-top:14px;background:var(--panel);border-radius:12px;padding:14px 16px}
+summary{cursor:pointer;font-weight:800;color:#0d5c53}
+.cta-card{background:linear-gradient(165deg,#0d5c53 0%,#04231f 88%);border:2px solid #f59e0b;border-radius:26px;padding:30px 22px 26px;margin:38px 0 10px;box-shadow:var(--shadow-hover);text-align:center;position:relative;overflow:hidden}
+.cta-card h3{font-size:22px;margin:8px 0 10px;color:#fff}
+.cta-card p{margin:6px 0 16px;color:#e8eef5;font-size:15px;text-align:left}
+.cta-card .note{color:#f59e0b;font-weight:800;font-size:14px;text-align:center}
+.cta-card .note a{color:#f59e0b}
+.cta-media{display:flex;justify-content:center;align-items:flex-end;gap:18px;margin:14px 0 18px}
+.cta-media .cta-icon{width:78px;height:78px;border-radius:18px;box-shadow:0 8px 18px rgba(0,0,0,.4),0 0 0 3px #f59e0b;background:#fff}
+.cta-media .cta-shot{height:205px;width:auto;max-width:52%;object-fit:cover;object-position:top center;border-radius:16px;background:#fff}
+.btn{display:block;text-align:center;padding:17px 14px;border-radius:15px;text-decoration:none;font-weight:800;font-size:16.5px;margin:11px 0;min-height:54px}
+.btn-ios{background:linear-gradient(135deg,var(--btn1-a),var(--btn1-b));color:var(--btn1-ink)}
+.btn-android{background:linear-gradient(135deg,var(--btn2-a),var(--btn2-b));color:#fff}
+.flyer-dl{margin:10px 0 2px;font-size:14.5px}
+.flyer-dl a{font-weight:800;color:#f59e0b}
+main ul{padding-left:1.35em} main ul>li{margin:6px 0}
 table{border-collapse:collapse;width:100%;margin:14px 0;font-size:14.5px}
-th,td{border:1px solid var(--card-border);padding:9px 10px;text-align:left;vertical-align:top}
-th{background:var(--panel);font-family:var(--font-head);font-weight:700}
-.hero .note{color:var(--hero-sub)}
-.dora-line{display:flex;align-items:center;gap:8px;font-weight:700;margin:8px 0}
-.hand{display:flex;flex-wrap:nowrap;justify-content:center;gap:2px;background:radial-gradient(120% 90% at 50% 0%,#2c8a4e 0%,#1f7a41 60%,#176335 100%);border-radius:12px;padding:12px 8px;margin:10px 0 6px}
-.tile{width:13.4%;max-width:48px;line-height:0}
-.tile img{width:100%;height:auto;display:block;border-radius:5px;box-shadow:0 2px 3px rgba(0,0,0,.35)}
-.tile.small{width:30px;max-width:30px}
-.hand-text{font-size:13px;color:var(--muted);margin:4px 0 10px}
+th,td{border:1px solid #bfe3da;padding:9px 10px;text-align:left;vertical-align:top;background:#fff}
+th{background:var(--panel);font-family:var(--font-head);font-weight:900}
+@media(max-width:480px){.cta-media .cta-shot{height:170px}.hero-shot-sm{width:80px}}
+.mg-lang-banner{margin:0 -16px;padding:9px 46px 9px 14px;background:var(--hero-grad);color:var(--hero-ink);font-size:13.5px;line-height:1.5;text-align:center;position:relative}
+.mg-lang-banner a{color:inherit;font-weight:800}
+.mg-lang-banner button{position:absolute;right:10px;top:50%;transform:translateY(-50%);width:30px;height:30px;padding:0;border:0;border-radius:50%;background:rgba(255,255,255,.25);color:inherit;font-size:16px;cursor:pointer}
 
-.hero .app-icon{float:right;width:82px;height:82px;border-radius:19px;margin:2px 0 10px 14px;box-shadow:0 6px 16px rgba(0,0,0,.35);background:#fff;position:relative;z-index:2}
-.cta-media{display:flex;justify-content:center;align-items:flex-end;gap:16px;margin:12px 0 16px}
-.cta-media .cta-icon{width:72px;height:72px;border-radius:16px;box-shadow:0 4px 10px rgba(0,0,0,.25);background:#fff}
-.cta-media .cta-shot{height:180px;width:auto;max-width:48%;object-fit:cover;object-position:top center;border-radius:12px;box-shadow:0 6px 14px rgba(0,0,0,.28);background:#fff}
-@media(max-width:480px){.hero .app-icon{width:68px;height:68px;border-radius:15px}.cta-media .cta-shot{height:150px}}
+:root{--qr-grad-1:#0d5c53;--qr-grad-2:#04231f;--qr-border:#f59e0b;--qr-ink:#fff;--qr-lead:#e8eef5;--qr-caption:#0d5c53;}
+/* ============================================================
+   標準QRブロック (v4 standard QR block)
+   正本: ソムリエv4（チラシ版）で片吉さんが承認した形 (2026-12-18)
+   色は CSS変数で系統ごとに差し替え可能。未指定ならソムリエ値が既定。
+   使い方の詳細は同フォルダの README.md を参照。
+   ============================================================ */
 
-.hero-visual{margin:20px 0 2px;text-align:center}
-.hero-visual .hero-phone{display:block;margin:0 auto;width:min(218px,60vw);height:auto;border-radius:26px;border:5px solid rgba(12,12,18,.9);box-shadow:0 18px 36px rgba(0,0,0,.4);background:#111}
-.hero-visual .hero-banner{display:block;width:100%;height:auto;border-radius:16px;box-shadow:0 14px 30px rgba(0,0,0,.35)}
-.hero-shot-sm{float:right;clear:right;width:92px;height:auto;border-radius:15px;border:3px solid rgba(12,12,18,.88);box-shadow:0 8px 18px rgba(0,0,0,.35);margin:10px 0 8px 12px;position:relative;z-index:2}
-.hero-banner-sm{display:block;width:min(340px,86%);height:auto;border-radius:12px;box-shadow:0 10px 22px rgba(0,0,0,.32);margin:16px auto 2px}
-@media(max-width:480px){.hero-shot-sm{width:78px;border-radius:12px}}
+.qr-section{background:linear-gradient(165deg,var(--qr-grad-1) 0%,var(--qr-grad-2) 85%);border:1px solid var(--qr-border);border-radius:26px;padding:28px 22px 24px;margin:22px 0 10px;box-shadow:var(--shadow,0 10px 26px rgba(0,0,0,.5));text-align:center}
+.qr-section h2{border-left:none;padding-left:0;margin:0 0 8px;font-size:21px;color:var(--qr-ink);text-align:center}
+.qr-section .qr-lead{margin:4px 0 16px;color:var(--qr-lead);font-size:14.5px}
+.qr-grid{display:flex;justify-content:center;gap:16px;flex-wrap:wrap;margin:6px 0 14px}
+.qr-item{margin:0;background:#fff;border-radius:16px;padding:14px 14px 10px;box-shadow:0 12px 26px rgba(0,0,0,.5)}
+.qr-item img{display:block;width:132px;height:132px}
+.qr-item figcaption{margin-top:8px;font-size:13.5px;font-weight:700;color:var(--qr-caption);font-family:var(--font-head,sans-serif)}
+@media(max-width:480px){.qr-item img{width:118px;height:118px}}
 </style>
 </head>
 <body>
@@ -195,12 +183,27 @@ th{background:var(--panel);font-family:var(--font-head);font-weight:700}
 <p>正解は肢3（正しいものは三つ＝ア・イ・ウ）。令和7年改正で新設された管理人制度。ア=正。所在等不明の区分所有者の専有部分につき、裁判所は管理人による管理を命ずる処分ができる（所有者不明専有部分管理命令。46条の2）。イ=正。管理が著しく不適当な専有部分につき、裁判所は管理不全専有部分管理人による管理を命ずることができる（46条の8）。ウ=正。管理が著しく不適当な共用部分につき、裁判所は管理不全共用部分管理人による管理を命ずることができる（46条の13）。エ=誤。これらは管理者に限らず利害関係人も申立てができる。よって正しいのはア・イ・ウの三つ。</p>
 <p class="note">類題・模試・学習記録はアプリで（全500問・無料）。</p>
 </details>
-</section><section class="cta-card">
+</section><h2>アプリで学ぶ</h2>
+<section class="flyer-panels" aria-label="アプリの特徴">
+<img src="../assets/flyer-panel-1.jpg" alt="本試験の10倍 500問。スキマ時間のマン管ドリル">
+<img src="../assets/flyer-panel-2.jpg" alt="「丸暗記」を防ぐ。ランダム出題で実力試し">
+<img src="../assets/flyer-panel-3.jpg" alt="解いて1秒で即解説。参考書いらずの高速演習">
+</section>
+<section class="cta-card">
 <h3>続きはアプリで無料</h3><div class="cta-media"><img class="cta-icon" src="../assets/icon.jpg" alt=""><img class="cta-shot" src="../assets/shot1.jpg" alt=""></div>
 <p>全500問＋本番形式の模試・学習記録・間違えた問題の復習はアプリ版で。スキマ時間に1問ずつ進められます。</p>
 <a class="btn btn-ios" href="https://apps.apple.com/jp/app/id6787681731?pt=129007059&ct=seo_mankan_unit-ownership-law&mt=8">App Store（iPhone / iPad）</a>
 <a class="btn btn-android" href="https://play.google.com/store/apps/details?id=com.millegrains.mansionkanrishiquiz&referrer=utm_source%3Dgoogle%26utm_medium%3Dorganic%26utm_campaign%3Dseo_mankan_unit-ownership-law">Google Play（Android）</a>
 <p class="note"><a href="https://millegrains.github.io/sns-cards/mankan.html">アプリ紹介ページはこちら</a></p>
+</section>
+<section class="qr-section">
+<h2>QRコードでダウンロード</h2>
+<p class="qr-lead">PCでご覧の方は、スマホでQRコードを読み取るとストアへ移動できます。</p>
+<div class="qr-grid">
+<figure class="qr-item"><img src="../assets/qr-ios.png" alt="iOS用QRコード"><figcaption>iOS用QRコード</figcaption></figure>
+<figure class="qr-item"><img src="../assets/qr-android.png" alt="Android用QRコード"><figcaption>Android用QRコード</figcaption></figure>
+</div>
+<p class="flyer-dl"><a href="../assets/mankan-flyer.pdf" download>印刷して配れるチラシ（A4・PDF）はこちら</a></p>
 </section><p class="note"><a href="../">テーマ一覧へ戻る</a></p>
 </main>
 </body>
