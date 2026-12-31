@@ -2621,7 +2621,18 @@
    }
   },
   "2026-12-31": {
+   "evening": {
+    "threads": {
+     "at": "2026-12-31T20:50:47+09:00",
+     "id": "18127571617987205",
+     "kind": "朝の投稿への返信"
+    }
+   },
    "failures": {
+    "evening": {
+     "facebook": 1,
+     "instagram": 1
+    },
     "morning": {
      "facebook": 3,
      "instagram": 3
